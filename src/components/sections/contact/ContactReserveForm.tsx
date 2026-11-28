@@ -2,6 +2,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { Phone, Mail, Clock, ShieldCheck, ArrowRight, CheckCircle2 } from "lucide-react";
 import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
 import ToastedSticker from "@/components/kit/ToastedSticker";
@@ -28,16 +29,21 @@ type ContactReserveFormProps = {
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const ContactReserveForm = ({
-  label = "Reservations",
+  label = "/Direct Action Studio",
   labels,
-  title = "Reserve a table",
-  description = "Tell us when you are coming and how many are hungry. We hold tables for fifteen minutes.",
-  submitText = "Send request",
-  successText = "Thanks, we will confirm by email",
-  details = ["1824 West Division St, Chicago", "Every day, 8 AM to 4 PM"],
-  imageSrc = "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "Dining room with tall windows",
-  stickerText = "say hello",
+  title = "Schedule Your Free Strategy Audit & Call",
+  description = "Ready to dominate local Google search and scale high-intent leads? Submit your business details below for a complimentary website & SEO audit delivered in under 2 hours.",
+  submitText = "Claim Free Audit & Strategy Call",
+  successText = "✓ Request Received! An Alice Web Design strategist will email your breakdown within 2 hours.",
+  details = [
+    "Direct Studio Line: (800) 555-ALICE",
+    "Response Guarantee: Under 2 Hours (Mon-Sat)",
+    "Strategy Audit: 100% Free & Zero Obligation",
+    "Location: Serving High-Growth Local Businesses Nationwide"
+  ],
+  imageSrc = "https://images.pexels.com/photos/39190485/pexels-photo-39190485.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  imageAlt = "Alice Web Design strategy consultation and high-tech workspace",
+  stickerText = "Alice Web Design · Fast Strategy Audit",
   ariaLabel,
   className,
 }: ContactReserveFormProps) => {
@@ -53,73 +59,120 @@ const ContactReserveForm = ({
   };
 
   const fields = [
-    { name: "name", label: `${labels?.name ?? "Name"}*`, type: "text", required: true, wide: true },
-    { name: "email", label: `${labels?.email ?? "Email"}*`, type: "email", required: true, wide: true },
-    { name: "date", label: `${labels?.date ?? "Date"}*`, type: "date", required: true, wide: false },
-    { name: "guests", label: `${labels?.guests ?? "Guests"}*`, type: "number", required: true, wide: false },
+    { name: "name", label: `${labels?.name ?? "Your Full Name"}*`, type: "text", placeholder: "e.g. Marcus Vance", required: true, wide: true },
+    { name: "email", label: `${labels?.email ?? "Business Email"}*`, type: "email", placeholder: "owner@yourcompany.com", required: true, wide: true },
+    { name: "phone", label: "Phone Number*", type: "tel", placeholder: "(555) 000-0000", required: true, wide: false },
+    { name: "service", label: "Package / Service", type: "text", placeholder: "e.g. Growth Engine / Local SEO", required: false, wide: false },
   ];
 
   return (
     <section aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
         <div className="flex flex-col">
-          {label && <p className="mb-4 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{label}</p>}
-          <SnellenbergWordRise tag="h2" text={title} className="text-balance text-[length:var(--text-h1)]" />
+          {label && (
+            <p className="mb-4 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
+              {label}
+            </p>
+          )}
+          <SnellenbergWordRise tag="h2" text={title} className="text-balance text-[length:var(--text-h1)] font-bold tracking-tight text-foreground" />
           {description && (
             <motion.p
               initial={reduce ? false : { opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.9, ease, delay: 0.15 }}
-              className="mt-4 max-w-[30em] text-balance text-[length:var(--text-body-lg)] leading-[1.4]"
+              className="mt-4 max-w-[32em] text-balance text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed"
             >
               {description}
             </motion.p>
           )}
+
+          {/* Quick Direct Contact Buttons */}
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <a
+              href="tel:8005552542"
+              className="btn-secondary py-2 px-4 text-xs font-mono uppercase flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10"
+            >
+              <Phone className="size-3.5" /> Call (800) 555-ALICE
+            </a>
+            <a
+              href="mailto:hello@alicewebdesign.com"
+              className="btn-secondary py-2 px-4 text-xs font-mono uppercase flex items-center gap-2"
+            >
+              <Mail className="size-3.5 text-primary" /> hello@alicewebdesign.com
+            </a>
+            <span className="px-3 py-1 rounded-full text-xs font-mono text-muted-foreground bg-card border border-border flex items-center gap-1.5">
+              <Clock className="size-3 text-primary animate-pulse" /> SLA: &lt; 2 Hours
+            </span>
+          </div>
+
+          {/* Form */}
           <motion.form
             onSubmit={onSubmit}
             initial={reduce ? false : { opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.9, ease, delay: 0.25 }}
-            className="mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-2 gap-x-[var(--gap)] gap-y-7"
+            className="mt-8 grid grid-cols-2 gap-x-[var(--gap)] gap-y-6 p-6 rounded-[var(--radius-card)] bg-card border border-border/80 shadow-[0_0_30px_rgba(0,0,0,0.3)]"
           >
             {fields.map((field) => (
               <label key={field.name} className={cn("flex min-w-0 flex-col gap-2", field.wide ? "col-span-2" : "col-span-1")}>
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{field.label}</p>
+                <p className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">{field.label}</p>
                 <input
                   name={field.name}
                   type={field.type}
                   required={field.required}
-                  min={field.type === "number" ? 1 : undefined}
-                  className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground"
+                  placeholder={field.placeholder}
+                  className="w-full min-w-0 rounded-lg border border-border bg-background/80 px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/60 focus:border-primary focus:ring-1 focus:ring-primary/50 font-sans"
                 />
               </label>
             ))}
             <label className="col-span-2 flex flex-col gap-2">
-              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{labels?.note ?? "Note"}</p>
-              <textarea name="note" rows={2} className="w-full resize-none border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none focus:border-foreground" />
+              <p className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
+                {labels?.note ?? "Your Website URL, City & Business Goals*"}
+              </p>
+              <textarea
+                name="note"
+                rows={3}
+                required
+                placeholder="e.g. www.mycompany.com in Chicago IL - want more HVAC emergency calls and better Google Maps rankings."
+                className="w-full resize-none rounded-lg border border-border bg-background/80 px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/60 focus:border-primary focus:ring-1 focus:ring-primary/50 font-sans"
+              />
             </label>
-            <div className="col-span-2 flex flex-wrap items-center gap-4">
-              <button type="submit" className="btn-primary">
-                <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">{submitText}</p>
+            <div className="col-span-2 flex flex-col gap-3 pt-2">
+              <button
+                type="submit"
+                className="btn-primary w-full py-4 text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(0,240,255,0.4)]"
+              >
+                <span className="btn-label">{submitText}</span>
+                <ArrowRight className="size-4" />
               </button>
-              {sent && <p role="status" className="text-[length:var(--text-small)]">{successText}</p>}
+              {sent && (
+                <div role="status" className="p-3 rounded-lg bg-primary/10 border border-primary/30 text-primary text-xs font-mono flex items-center gap-2">
+                  <CheckCircle2 className="size-4 shrink-0" />
+                  <span>{successText}</span>
+                </div>
+              )}
             </div>
           </motion.form>
+
           {details.length > 0 && (
-            <div className="mt-[clamp(2rem,4vw,3.5rem)] flex flex-col gap-1 border-t border-border pt-5">
+            <div className="mt-8 flex flex-col gap-1.5 border-t border-border pt-5">
               {details.map((line, index) => (
-                <p key={index} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{line}</p>
+                <p key={index} className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-muted-foreground flex items-center gap-2">
+                  <ShieldCheck className="size-3.5 text-primary shrink-0" /> {line}
+                </p>
               ))}
             </div>
           )}
         </div>
+
+        {/* Right side Image & Sticker */}
         <div ref={photoRef} className="relative min-h-[26rem] lg:min-h-[36rem]">
           <motion.div style={{ clipPath: reduce ? undefined : clipPath }} className="absolute inset-0">
-            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.18} className="aspect-auto size-full rounded-[var(--radius-image)]" />
+            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.18} className="aspect-auto size-full rounded-[var(--radius-image)] border border-border" />
           </motion.div>
-          <ToastedSticker text={stickerText} glyph="heart" className="absolute -left-4 -top-6 size-24 lg:-left-10 lg:size-32" />
+          <ToastedSticker text={stickerText} glyph="sparkles" className="absolute -left-4 -top-6 size-24 lg:-left-10 lg:size-32" />
         </div>
       </div>
     </section>
