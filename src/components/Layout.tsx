@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="default" data-pattern="stripes">
       <header data-webild-section="Header">
         <NavbarSlashLinks
-          brand="NEXUS WEB LABS"
+          brand="Alice Web Design"
           navItems={[
             {
               name: "Services",
@@ -50,14 +50,14 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterWordmarkMarquee
-          wordmark="NEXUS WEB LABS"
+          wordmark="Alice Web Design"
           stickerText="Futuristic Local Web Design · 3x Lead Growth"
           newsletterTitle="Receive our monthly Local SEO & Web Conversion playbooks"
           emailLabel="Business Email*"
           emailPlaceholder="owner@yourcompany.com"
           submitText="Get Growth Insights"
           imageSrc="https://images.pexels.com/photos/33714894/pexels-photo-33714894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Nexus Web Labs digital engineering studio setup"
+          imageAlt="Alice Web Design digital engineering studio setup"
           caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
             {
@@ -141,10 +141,10 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 NEXUS WEB LABS. All rights reserved."
-          credit="NEXUS WEB LABS - Dominating Local Search with Futuristic Web Design"
+          copyright="© 2026 Alice Web Design. All rights reserved."
+          credit="Alice Web Design - Dominating Local Search with Futuristic Web Design"
           successText="You're subscribed! Check your inbox for our local growth strategy guide."
-          ariaLabel="Nexus Web Labs footer"
+          ariaLabel="Alice Web Design footer"
         />
       </footer>
     </div>
