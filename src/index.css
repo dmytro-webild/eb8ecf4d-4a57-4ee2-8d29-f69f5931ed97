@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Lora:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #5a2d16;
-  --primary-cta-text: #f6f0e6;
-  --secondary-cta: #ece0cc;
-  --secondary-cta-text: #5a2d16;
-  --background-accent: #ece0cc;
+  --primary-cta: #ea580c;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #0f172a;
+  --secondary-cta-text: #ffffff;
+  --background-accent: #0f172a;
 
-  --background: #f6f0e6;
-  --foreground: #5a2d16;
-  --card: #f3e9d6;
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --card: #f8fafc;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,38 +25,39 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e8e2d8;
-  --muted-foreground: #80502f;
-  --accent: var(--background-accent);
-  --accent-foreground: #5a2d16;
-  --deep: #241510;
-  --brand: #5a2d16;
-  --sand: #ece0cc;
-  --deep-foreground: #f6f0e6;
-  --destructive: #ad0000;
-  --destructive-foreground: #f8f5e9;
-  --border: #e6dccb;
-  --input: #5a2d16;
+  --muted: #f1f5f9;
+  --muted-foreground: #475569;
+  --accent: #ea580c;
+  --accent-foreground: #ffffff;
+  --deep: #0a0f1d;
+  --brand: #ea580c;
+  --sand: #ffede0;
+  --deep-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #0f172a;
   --ring: var(--primary-cta);
-  --tint-1: #f3e9d6;
-  --tint-2: #efe0d0;
-  --tint-3: #e8e2d8;
+  --tint-1: #f8fafc;
+  --tint-2: #f1f5f9;
+  --tint-3: #ffede0;
 
-  --font-heading: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --font-body: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-label: "DM Mono", ui-monospace, Menlo, monospace;
-  --heading-weight: 400;
-  --heading-tracking: -0.045em;
-  --heading-leading: 1.05;
-  --text-display: clamp(4rem, 1.8rem + 10vw, 11rem);
-  --text-h1: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
-  --text-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
-  --text-h3: clamp(1.375rem, 1.2rem + 0.75vw, 1.75rem);
+  --font-heading: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --heading-weight: 700;
+  --heading-tracking: -0.02em;
+  --heading-leading: 1.1;
+  --text-display: clamp(2.5rem, 1.8rem + 3.5vw, 4.5rem);
+  --text-h1: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --text-h2: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
   --text-body-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
   --text-body: clamp(0.975rem, 0.95rem + 0.12vw, 1.0625rem);
   --text-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
-  --text-label: 1rem;
-  --label-tracking: 0.02em;
+  --text-label: 0.875rem;
+  --label-tracking: 0.05em;
+  --label-case: uppercase;
   --label-case: uppercase;
 
   --gutter: clamp(1rem, 0.6rem + 1.6vw, 2.5rem);
