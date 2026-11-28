@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { Layout, Search, Zap, Calendar, ShieldCheck, BarChart3, ArrowRight, CheckCircle2 } from "lucide-react";
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
 
 export type ServiceItem = {
@@ -8,52 +9,60 @@ export type ServiceItem = {
   description: string;
   features: string[];
   badge?: string;
+  icon?: string;
 };
 
-const DEFAULT_SERVICES: ServiceItem[] = [
+const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] = [
   {
     id: "web-design",
     code: "01 // DESIGN ENGINE",
     title: "High-Converting Futuristic Web Design",
-    description: "Sleek, ultra-modern interfaces engineered for maximum conversion. We craft mobile-first digital experiences that establish immediate market authority.",
-    features: ["Custom high-tech visuals", "Flawless mobile optimization", "Conversion-focused copy & UX", "Interactive UI components"],
-    badge: "CORE ENGINE"
+    description: "Sleek, modern web architecture engineered to convert local visitors into active inquiries. Built for mobile-first speed, flawless branding, and high market authority.",
+    features: ["Custom high-tech visuals & UI", "Flawless mobile & tablet optimization", "Conversion-focused copy & UX design", "Sub-800ms page render speed"],
+    badge: "CORE ENGINE",
+    iconComponent: Layout
   },
   {
     id: "local-seo",
     code: "02 // SEARCH MATRIX",
-    title: "Google Local 3-Pack Domination",
-    description: "Dominate Google Maps and local search results when nearby customers search for your services. We engineer hyper-targeted local search visibility.",
-    features: ["Google Business Profile optimization", "Local keyword domination", "Geo-targeted landing pages", "High-authority local citations"],
-    badge: "HIGH IMPACT"
+    title: "Google Local 3-Pack SEO Domination",
+    description: "Put your business at the top of Google Maps and local organic search results when nearby customers search for your exact services.",
+    features: ["Google Business Profile optimization", "High-intent local keyword domination", "Geo-targeted service area pages", "Local citation & map pack sync"],
+    badge: "HIGH ROI",
+    iconComponent: Search
   },
   {
     id: "lead-automation",
     code: "03 // AUTOMATION",
-    title: "Automated Lead & Booking Systems",
-    description: "Convert site visitors into paying clients around the clock with integrated online scheduling, instant SMS notifications, and automated intake forms.",
-    features: ["24/7 online calendar booking", "Instant SMS & email lead alerts", "Smart multi-step intake forms", "CRM & Zapier integration"]
+    title: "Automated 24/7 Lead & Booking Engines",
+    description: "Never miss a customer inquiry. Capture high-intent leads automatically around the clock with instant SMS alerts and calendar booking integration.",
+    features: ["24/7 online calendar scheduling", "Instant SMS & email lead notifications", "Multi-step smart intake forms", "Zapier & CRM workflow integration"],
+    badge: "24/7 SYSTEM",
+    iconComponent: Calendar
   },
   {
     id: "speed-cloud",
     code: "04 // INFRASTRUCTURE",
-    title: "Sub-Second Speed & Cloud Security",
-    description: "Built on global edge networks ensuring page load times under 0.8 seconds. Ultra-fast speeds boost Google rankings and eliminate bounce rates.",
-    features: ["Sub-800ms page load speeds", "Enterprise SSL & DDoS shield", "Global CDN edge deployment", "99.99% uptime guarantee"]
+    title: "Sub-Second Speed & Edge Hosting",
+    description: "Deployed on global edge cloud networks guaranteeing load speeds under 0.8s, eliminating bounce rates, and boosting Google SEO rank factors.",
+    features: ["Sub-800ms mobile page load times", "Enterprise SSL & DDoS security shield", "Global CDN edge infrastructure", "99.99% uptime SLA guarantee"],
+    iconComponent: Zap
   },
   {
     id: "reputation-booster",
     code: "05 // REPUTATION",
-    title: "Automated 5-Star Review Engine",
-    description: "Automatically collect positive Google reviews from happy clients to build unshakeable trust and supercharge your local search algorithm rankings.",
-    features: ["Automated SMS review requests", "Google Maps review sync", "Customer feedback filtering", "Trust badge embeds"]
+    title: "Automated 5-Star Review Booster",
+    description: "Automatically convert satisfied clients into 5-star Google reviews. Supercharge your local reputation and trigger Google algorithm rank boosts.",
+    features: ["Automated SMS review requests", "Direct Google Maps review syncing", "Customer satisfaction filtering", "Live review badges for your website"],
+    iconComponent: ShieldCheck
   },
   {
     id: "growth-analytics",
     code: "06 // ANALYTICS",
     title: "Continuous Local Growth Analytics",
-    description: "Stay ahead of competitors with transparent real-time performance dashboards tracking calls, form leads, map rankings, and organic growth.",
-    features: ["Live lead & call tracking", "Monthly keyword performance", "Conversion rate optimization", "Dedicated strategy support"]
+    description: "Track real-time lead volume, call conversions, Google Maps keyword standings, and organic website growth with transparent monthly reporting.",
+    features: ["Live call & web lead dashboard", "Monthly local keyword tracking", "Conversion rate optimization tweaks", "Dedicated strategist support"],
+    iconComponent: BarChart3
   }
 ];
 
@@ -66,12 +75,14 @@ type ServicesGridProps = {
 };
 
 export default function ServicesGrid({
-  label = "/Core Capabilities",
+  label = "/Clear High-Impact Services",
   title = "Engineering Local Market Domination",
-  description = "Everything local businesses need to outshine competitors, capture high-intent leads, and turn local search traffic into predictable revenue.",
-  services = DEFAULT_SERVICES,
+  description = "Transparent, specialized digital solutions designed to help local service businesses capture high-intent Google search traffic and convert leads into revenue.",
+  services,
   ariaLabel = "Services section"
 }: ServicesGridProps) {
+  const displayServices = services || DEFAULT_SERVICES;
+
   return (
     <section aria-label={ariaLabel} className="relative py-[var(--section-space)] px-[var(--gutter)] bg-background">
       <div className="mx-auto max-w-[var(--max-w)]">
@@ -94,69 +105,97 @@ export default function ServicesGrid({
 
         {/* Services Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          {services.map((service, index) => (
-            <motion.div
-              key={service.id}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: index * 0.08 }}
-              className="group relative flex flex-col justify-between p-8 rounded-[var(--radius-card)] bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,240,255,0.08)]"
-            >
-              <div>
-                {/* Card Code & Badge */}
-                <div className="flex items-center justify-between gap-4 mb-6">
-                  <span className="font-mono text-xs tracking-wider text-primary/80 uppercase">
-                    {service.code}
-                  </span>
-                  {service.badge && (
-                    <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-mono uppercase tracking-widest bg-primary/10 text-primary border border-primary/20">
-                      {service.badge}
-                    </span>
-                  )}
+          {displayServices.map((service, index) => {
+            const IconComp = (service as { iconComponent?: React.ElementType }).iconComponent || Layout;
+            return (
+              <motion.div
+                key={service.id}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.6, delay: index * 0.08 }}
+                className="group relative flex flex-col justify-between p-8 rounded-[var(--radius-card)] bg-card border border-border/80 hover:border-primary transition-all duration-300 hover:shadow-[0_0_35px_rgba(0,240,255,0.12)]"
+              >
+                <div>
+                  {/* Card Header: Icon, Code & Badge */}
+                  <div className="flex items-center justify-between gap-4 mb-6">
+                    <div className="flex items-center gap-3">
+                      <div className="size-10 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-300">
+                        <IconComp className="size-5" />
+                      </div>
+                      <span className="font-mono text-xs tracking-wider text-primary/90 uppercase font-semibold">
+                        {service.code}
+                      </span>
+                    </div>
+                    {service.badge && (
+                      <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-mono uppercase tracking-widest bg-primary/10 text-primary border border-primary/30 font-bold">
+                        {service.badge}
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Title */}
+                  <h3 className="font-heading text-[length:var(--text-h3)] text-foreground font-bold mb-3 group-hover:text-primary transition-colors duration-300">
+                    {service.title}
+                  </h3>
+
+                  {/* Description */}
+                  <p className="font-sans text-[length:var(--text-small)] text-muted-foreground leading-relaxed mb-6">
+                    {service.description}
+                  </p>
                 </div>
 
-                {/* Title */}
-                <h3 className="font-heading text-[length:var(--text-h3)] text-foreground font-bold mb-3 group-hover:text-primary transition-colors duration-300">
-                  {service.title}
-                </h3>
+                <div>
+                  {/* Key Deliverables Bullet List */}
+                  <div className="pt-6 border-t border-border/60 mb-6">
+                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground font-semibold mb-3">
+                      Key Deliverables:
+                    </p>
+                    <ul className="space-y-2">
+                      {service.features.map((feat, fIdx) => (
+                        <li key={fIdx} className="flex items-start text-xs font-sans text-foreground/90">
+                          <CheckCircle2 className="size-3.5 text-primary shrink-0 mr-2 mt-0.5" />
+                          <span>{feat}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
-                {/* Description */}
-                <p className="font-sans text-[length:var(--text-small)] text-muted-foreground leading-relaxed mb-6">
-                  {service.description}
-                </p>
-              </div>
-
-              {/* Feature Bullet List */}
-              <div className="pt-6 border-t border-border/60">
-                <ul className="space-y-2">
-                  {service.features.map((feat, fIdx) => (
-                    <li key={fIdx} className="flex items-center text-xs font-mono text-foreground/80">
-                      <span className="text-primary font-bold mr-2">›</span>
-                      {feat}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </motion.div>
-          ))}
+                  {/* Direct Contact Button */}
+                  <a
+                    href="#consultation"
+                    className="w-full btn-secondary text-xs flex items-center justify-center gap-2 group-hover:border-primary/60 group-hover:text-primary transition-colors"
+                  >
+                    <span className="btn-label font-mono uppercase tracking-wider">Book This Service</span>
+                    <ArrowRight className="size-3.5 group-hover:translate-x-1 transition-transform" />
+                  </a>
+                </div>
+              </motion.div>
+            );
+          })}
         </div>
 
-        {/* CTA banner below services */}
-        <div className="mt-16 p-8 rounded-[var(--radius-card)] bg-gradient-to-r from-card via-muted to-card border border-primary/20 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h4 className="font-heading text-xl text-foreground font-bold mb-1">
-              Need a custom high-tech setup for your business?
+        {/* Strong CTA banner below services */}
+        <div className="mt-16 p-8 rounded-[var(--radius-card)] bg-gradient-to-r from-card via-tint-1 to-card border border-primary/40 shadow-[0_0_30px_rgba(0,240,255,0.1)] flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <span className="size-2 rounded-full bg-primary animate-pulse" />
+              <p className="font-mono text-xs uppercase tracking-wider text-primary font-bold">Ready to outrank local competitors?</p>
+            </div>
+            <h4 className="font-heading text-xl text-foreground font-bold">
+              Get a Customized Web & Local SEO Audit For Your Business
             </h4>
             <p className="font-sans text-sm text-muted-foreground">
-              We build tailor-made digital growth engines designed for your specific local industry.
+              We analyze your current Google position, site speed, and conversion gaps in under 2 hours.
             </p>
           </div>
           <a
             href="#consultation"
-            className="btn-primary shrink-0"
+            className="btn-primary shrink-0 text-sm py-3 px-6 shadow-[0_0_25px_rgba(0,240,255,0.4)]"
           >
-            <span className="btn-label">Book Free Strategy Call</span>
+            <span className="btn-label font-bold uppercase tracking-wider flex items-center gap-2">
+              Request Free Audit & Strategy Call <ArrowRight className="size-4" />
+            </span>
           </a>
         </div>
       </div>
