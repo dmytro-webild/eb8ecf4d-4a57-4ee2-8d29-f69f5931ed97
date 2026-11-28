@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useRef } from "react";
 import { animate, motion, useMotionValue, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { Phone } from "lucide-react";
 import { useCoverNext } from "@/components/kit/sectionNeighbour";
 import { MotionMedia } from "@/components/kit/Media";
 
@@ -9,6 +10,7 @@ type HeroWordmarkWindowProps = {
   title?: string;
   description?: string;
   primaryButton?: Cta;
+  secondaryButton?: Cta;
   imageSrc?: string;
   imageAlt?: string;
   leftLabel?: string;
@@ -29,14 +31,15 @@ const STRIPES = {
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
 const HeroWordmarkWindow = ({
-  title = "Crumb & Butter",
-  description = "All-day brunch and smash burgers on a Chicago corner, made from scratch every morning.",
+  title = "Alice Web Design",
+  description = "Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market.",
   primaryButton,
-  imageSrc = "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  secondaryButton,
+  imageSrc = "https://images.pexels.com/photos/1161929/pexels-photo-1161929.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   imageAlt = "",
-  leftLabel = "/Serving since 2012",
-  rightLabel = "/Scroll down",
-  marquee = ["Bun", "Based in Chicago", "Your corner for crispiness"],
+  leftLabel = "/Next-Gen Web Engineering",
+  rightLabel = "/Get Found Online",
+  marquee = ["High-Converting Web Design", "Google Local 3-Pack SEO", "Sub-800ms Load Speed"],
   introDelay = 0,
   handoff = false,
   ariaLabel,
@@ -136,11 +139,20 @@ const HeroWordmarkWindow = ({
                 {description}
               </motion.p>
             )}
-            {primaryButton && (
-              <motion.div {...rise(textAt + 0.1)} className="mt-[clamp(1rem,2.5svh,1.5rem)]">
-                <a href={primaryButton.href ?? "#"} className="btn-primary">
-                  <p className="btn-label">{primaryButton.text}</p>
-                </a>
+            {(primaryButton || secondaryButton) && (
+              <motion.div {...rise(textAt + 0.1)} className="mt-[clamp(1rem,2.5svh,1.5rem)] flex flex-wrap items-center justify-center gap-3.5 z-10">
+                {primaryButton && (
+                  <a href={primaryButton.href ?? "#"} className="btn-primary py-3.5 px-7 text-sm font-bold uppercase tracking-wider shadow-[0_0_25px_rgba(0,240,255,0.4)]">
+                    <p className="btn-label">{primaryButton.text}</p>
+                  </a>
+                )}
+                {secondaryButton && (
+                  <a href={secondaryButton.href ?? "#"} className="btn-secondary py-3.5 px-6 text-sm font-bold border-primary/40 text-foreground hover:border-primary">
+                    <p className="btn-label flex items-center gap-2 font-mono uppercase tracking-wider">
+                      <Phone className="size-4 text-primary shrink-0" /> {secondaryButton.text}
+                    </p>
+                  </a>
+                )}
               </motion.div>
             )}
           </motion.div>

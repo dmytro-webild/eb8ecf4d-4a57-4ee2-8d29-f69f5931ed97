@@ -57,12 +57,12 @@ const NavbarSlashLinks = ({
           </a>
 
           {navItems.length > 0 && (
-            <ul className="hidden min-w-0 items-center gap-[clamp(1rem,1.8vw,1.5rem)] min-[94.5rem]:flex">
+            <ul className="hidden min-w-0 items-center gap-[clamp(1rem,1.8vw,1.5rem)] lg:flex">
               {navItems.map((item, i) => (
                 <li key={`${i}-${item.href}`}>
                   <a
                     href={item.href}
-                    className="relative whitespace-nowrap font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] after:absolute after:inset-x-0 after:-bottom-[0.3rem] after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-500 after:ease-[cubic-bezier(0.22,1,0.36,1)] hover:after:scale-x-100"
+                    className="relative whitespace-nowrap font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] after:absolute after:inset-x-0 after:-bottom-[0.3rem] after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-500 after:ease-[cubic-bezier(0.22,1,0.36,1)] hover:after:scale-x-100 text-foreground/90 hover:text-primary transition-colors"
                   >
                     {`/${item.name}`}
                   </a>
@@ -71,20 +71,20 @@ const NavbarSlashLinks = ({
             </ul>
           )}
 
-          <div className="flex shrink-0 items-center">
+          <div className="flex shrink-0 items-center gap-3">
             {primaryButton && (
               <a
                 href={primaryButton.href}
-                className="relative hidden whitespace-nowrap font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] after:absolute after:inset-x-0 after:-bottom-[0.3rem] after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-500 after:ease-[cubic-bezier(0.22,1,0.36,1)] hover:after:scale-x-100 min-[94.5rem]:block"
+                className="btn-primary py-2 px-4 text-xs font-mono uppercase tracking-wider hidden lg:inline-flex items-center shadow-[0_0_15px_rgba(0,240,255,0.4)]"
               >
-                {`/${primaryButton.text}`}
+                <span className="btn-label">{primaryButton.text}</span>
               </a>
             )}
             <button
               type="button"
               aria-expanded={open}
               onClick={() => setOpen(true)}
-              className="flex min-h-[2.75rem] items-center font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] min-[94.5rem]:hidden"
+              className="flex min-h-[2.75rem] items-center font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] lg:hidden"
             >
               {`/${menuText}`}
             </button>
@@ -104,7 +104,7 @@ const NavbarSlashLinks = ({
             animate={reduce ? { opacity: 1 } : { clipPath: "inset(0 0 0% 0)" }}
             exit={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.7, ease: [0.65, 0, 0.35, 1] }}
-            className="fixed inset-0 z-[70] flex flex-col bg-background text-primary min-[94.5rem]:hidden"
+            className="fixed inset-0 z-[70] flex flex-col bg-background text-primary lg:hidden"
           >
             <div className="mx-auto flex h-[4rem] w-[var(--container)] flex-none items-center justify-between border-b border-border">
               <p className="-mb-[0.2em] truncate pb-[0.2em] text-[length:var(--text-body-lg)] font-semibold leading-none tracking-[-0.02em]">{brand}</p>
@@ -116,7 +116,7 @@ const NavbarSlashLinks = ({
                 {`/${closeText}`}
               </button>
             </div>
-            <ul className="mx-auto mt-[clamp(2rem,8svh,4rem)] flex w-[var(--container)] flex-col gap-[0.5rem]">
+            <ul className="mx-auto mt-[clamp(2rem,8svh,4rem)] flex w-[var(--container)] flex-col gap-[1rem]">
               {navItems.map((item, i) => (
                 <li key={`${i}-${item.href}`} className="overflow-hidden pb-[0.1em]">
                   <motion.a
@@ -125,20 +125,24 @@ const NavbarSlashLinks = ({
                     initial={reduce ? false : { y: "110%" }}
                     animate={{ y: "0%" }}
                     transition={{ duration: 0.8, ease: EASE_OUT, delay: 0.25 + i * 0.05 }}
-                    className="block font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[1.05] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]"
+                    className="block font-[family-name:var(--font-heading)] text-2xl font-bold tracking-[var(--heading-tracking)] text-foreground hover:text-primary transition-colors"
                   >
                     {item.name}
                   </motion.a>
                 </li>
               ))}
+              {primaryButton && (
+                <li className="pt-6">
+                  <a
+                    href={primaryButton.href}
+                    onClick={() => setOpen(false)}
+                    className="btn-primary w-full py-3.5 text-center text-sm font-mono uppercase tracking-wider flex items-center justify-center shadow-[0_0_20px_rgba(0,240,255,0.4)]"
+                  >
+                    <span className="btn-label">{primaryButton.text}</span>
+                  </a>
+                </li>
+              )}
             </ul>
-            {primaryButton && (
-              <div className="mx-auto mt-auto w-[var(--container)] pb-[var(--gutter)] pt-[2rem]">
-                <a href={primaryButton.href} onClick={() => setOpen(false)} className="btn-primary w-full">
-                  <p className="btn-label">{primaryButton.text}</p>
-                </a>
-              </div>
-            )}
           </motion.div>
         )}
       </AnimatePresence>
