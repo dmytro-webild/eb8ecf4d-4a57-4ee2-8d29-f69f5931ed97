@@ -19,14 +19,14 @@ export default function HomePage() {
           "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&w=1200",
           "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&w=1200"
         ]}
-        label="/NEXUS WEB LABS"
+        label="/Alice Web Design"
         caption="/Futuristic Web Design & Local Search Domination"
       />
 
       {/* Hero Section */}
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
-          title="NEXUS WEB LABS"
+          title="Alice Web Design"
           description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market."
           imageSrc="https://images.pexels.com/photos/8171308/pexels-photo-8171308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
           imageAlt="Futuristic high-tech web design agency workspace and digital dashboard"
@@ -112,7 +112,7 @@ export default function HomePage() {
           sticker="Sub-0.8s Load Speed"
           plainLabels
           maskReveal
-          ariaLabel="Performance metrics and growth statistics for Nexus Web Labs"
+          ariaLabel="Performance metrics and growth statistics for Alice Web Design"
           items={[
             {
               value: 310,
@@ -148,12 +148,12 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="TestimonialVideoCoverflow" data-webild-section-id="TestimonialVideoCoverflow-1" data-section="testimonial">
         <TestimonialVideoCoverflow
           label="/Client Success Stories"
-          title="What local business leaders say about Nexus"
+          title="What local business leaders say about Alice Web Design"
           items={[
             {
               name: "Marcus Vance",
               caption: "Owner, Vance Heating & Air",
-              quote: "Nexus redesigned our site with a sleek high-tech look and got us into the Google Local 3-Pack within 6 weeks. Our emergency service calls doubled!",
+              quote: "Alice Web Design redesigned our site with a sleek high-tech look and got us into the Google Local 3-Pack within 6 weeks. Our emergency service calls doubled!",
               imageSrc: "https://images.pexels.com/photos/8482824/pexels-photo-8482824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "Marcus Vance, HVAC company owner"
             },
@@ -167,7 +167,7 @@ export default function HomePage() {
             {
               name: "Jason Thorne",
               caption: "Managing Partner, Thorne Legal",
-              quote: "Our previous site looked stuck in 2010. Nexus delivered a confident, high-tech site that commands authority. Local consultations are up 180%.",
+              quote: "Our previous site looked stuck in 2010. Alice Web Design delivered a confident, high-tech site that commands authority. Local consultations are up 180%.",
               imageSrc: "https://picsum.photos/seed/291083330/1200/800",
               imageAlt: "Jason Thorne"
             },
@@ -181,7 +181,7 @@ export default function HomePage() {
             {
               name: "David Chen",
               caption: "Director, Apex Roofing & Solar",
-              quote: "Transparent pricing, zero technical headaches, and real revenue results. If you want your local business to dominate online search, hire Nexus.",
+              quote: "Transparent pricing, zero technical headaches, and real revenue results. If you want your local business to dominate online search, hire Alice Web Design.",
               imageSrc: "https://picsum.photos/seed/1659615294/1200/800",
               imageAlt: "David Chen"
             }
@@ -228,15 +228,15 @@ export default function HomePage() {
           title="Schedule Your Free Strategy Audit & Web Consultation"
           description="Ready to transform your online presence and dominate local search? Request your complimentary web & SEO audit below, and our team will get back to you in under 2 hours."
           submitText="Claim Free Audit & Strategy Call"
-          successText="Thank you! Your free audit request has been received. A Nexus strategist will email your breakdown within 2 hours."
+          successText="Thank you! Your free audit request has been received. An Alice Web Design strategist will email your breakdown within 2 hours."
           details={[
-            "Direct Studio Line: (800) 555-NEXUS",
+            "Direct Studio Line: (800) 555-ALICE",
             "Response Guarantee: Under 2 Hours (Mon-Sat)",
             "Strategy Audit: 100% Free & Zero Obligation",
             "Location: Serving High-Growth Local Businesses Nationwide"
           ]}
-          imageAlt="Nexus Web Labs strategy consultation and high-tech workspace"
-          stickerText="Nexus Web Labs · Growth Audit"
+          imageAlt="Alice Web Design strategy consultation and high-tech workspace"
+          stickerText="Alice Web Design · Growth Audit"
           labels={{
             name: "Your Full Name*",
             email: "Business Email*",
