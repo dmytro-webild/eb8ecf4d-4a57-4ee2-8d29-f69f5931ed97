@@ -28,8 +28,8 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Alice Web Design"
           description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market."
-          imageSrc="https://images.pexels.com/photos/8171308/pexels-photo-8171308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Futuristic high-tech web design agency workspace and digital dashboard"
+          imageSrc="https://images.pexels.com/photos/39205065/pexels-photo-39205065.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageAlt="Modern aesthetic web design studio team collaborating on website projects"
           leftLabel="/Next-Gen Web Engineering"
           rightLabel="/Get Found Online"
           primaryButton={{
