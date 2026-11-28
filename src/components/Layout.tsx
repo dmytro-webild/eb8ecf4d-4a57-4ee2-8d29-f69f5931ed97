@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="default" data-pattern="stripes">
       <header data-webild-section="Header">
         <NavbarSlashLinks
-          brand="Mercado Sabor Latino"
+          brand="La Hacienda Restaurant"
           navItems={[
             {
               name: "Inicio",
@@ -18,8 +18,12 @@ export default function Layout() {
               href: "#about"
             },
             {
-              name: "Productos",
+              name: "Menú",
               href: "#product"
+            },
+            {
+              name: "Reseñas",
+              href: "#testimonial"
             },
             {
               name: "Preguntas",
@@ -31,7 +35,7 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Visítanos",
+            text: "Ordenar / Reservar",
             href: "#contact-reserve-form"
           }}
           introDelay={3}
@@ -42,25 +46,29 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterWordmarkMarquee
-          wordmark="Mercado Sabor Latino"
-          stickerText="Sabor auténtico"
-          newsletterTitle="Recibe ofertas y recetas en tu correo"
+          wordmark="La Hacienda Restaurant"
+          stickerText="Sabor Tradicional · Springfield"
+          newsletterTitle="Recibe nuestras ofertas de la semana y nuevos platillos"
           emailLabel="Correo electrónico*"
-          emailPlaceholder="hola@mercadosaborlatino.com"
+          emailPlaceholder="tu-correo@ejemplo.com"
           submitText="Suscribirse"
-          imageSrc="https://img.b2bpic.net/free-photo/female-holding-watermelon-while-purchasing-fruits-market_23-2148209689.jpg"
-          imageAlt="Cliente seleccionando vegetales frescos en Mercado Sabor Latino"
-          caption="/Lo mejor de nuestra tierra cada día"
+          imageSrc="https://images.pexels.com/photos/38343418/pexels-photo-38343418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageAlt="Platillos tradicionales en La Hacienda Restaurant"
+          caption="/7037 Brookfield Plaza #2918, Springfield, VA 22150"
           columns={[
             {
-              title: "Dirección",
+              title: "Ubicación",
               items: [
                 {
-                  label: "Calle de la Hispanidad 450",
+                  label: "7037 Brookfield Plaza #2918",
                   href: "#contact-reserve-form"
                 },
                 {
-                  label: "Ver en mapa",
+                  label: "Springfield, VA 22150",
+                  href: "#contact-reserve-form"
+                },
+                {
+                  label: "Ubicados en Brookfield Plaza",
                   href: "#contact-reserve-form"
                 }
               ]
@@ -69,10 +77,10 @@ export default function Layout() {
               title: "Horario",
               items: [
                 {
-                  label: "Lun - Sáb: 8:00 - 21:00"
+                  label: "Lunes a Domingo: 10:00 AM - 2:00 AM"
                 },
                 {
-                  label: "Dom: 9:00 - 18:00"
+                  label: "Abierto todos los días (Cierra 2 AM)"
                 }
               ]
             },
@@ -80,8 +88,28 @@ export default function Layout() {
               title: "Contacto",
               items: [
                 {
-                  label: "hola@mercadosaborlatino.com",
-                  href: "mailto:hola@mercadosaborlatino.com"
+                  label: "Tel: (703) 866-0205",
+                  href: "tel:7038660205"
+                },
+                {
+                  label: "Rango: $10–20 por persona"
+                }
+              ]
+            },
+            {
+              title: "Servicios",
+              items: [
+                {
+                  label: "Comer en el lugar (Dine-in)"
+                },
+                {
+                  label: "Para llevar (Takeout)"
+                },
+                {
+                  label: "Entrega a domicilio (Delivery)"
+                },
+                {
+                  label: "Pedidos en línea"
                 }
               ]
             },
@@ -97,33 +125,24 @@ export default function Layout() {
                   href: "#about"
                 },
                 {
-                  label: "Productos",
+                  label: "Menú Destacado",
                   href: "#product"
                 },
                 {
-                  label: "Preguntas frecuentes",
-                  href: "#faq-slash-list"
-                }
-              ]
-            },
-            {
-              title: "Redes sociales",
-              items: [
-                {
-                  label: "Instagram",
-                  href: "#"
+                  label: "Reseñas de Clientes",
+                  href: "#testimonial"
                 },
                 {
-                  label: "Facebook",
-                  href: "#"
+                  label: "Reservas",
+                  href: "#contact-reserve-form"
                 }
               ]
             }
           ]}
-          copyright="© 2026 Mercado Sabor Latino. Todos los derechos reservados."
-          credit="Mercado Sabor Latino"
-          successText="¡Te has suscrito correctamente!"
-          ariaLabel="Pie de página"
+          copyright="© 2026 La Hacienda Restaurant. Todos los derechos reservados."
+          credit="La Hacienda Restaurant - Springfield, VA"
+          successText="¡Te has suscrito a las noticias de La Hacienda!"
+          ariaLabel="Pie de página de La Hacienda Restaurant"
         />
       </footer>
     </div>
