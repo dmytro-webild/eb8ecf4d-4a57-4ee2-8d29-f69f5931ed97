@@ -18,7 +18,7 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
     code: "01 // DESIGN ENGINE",
     title: "High-Converting Futuristic Web Design",
     description: "Sleek, modern web architecture engineered to convert local visitors into active inquiries. Built for mobile-first speed, flawless branding, and high market authority.",
-    features: ["Custom high-tech visuals & UI", "Flawless mobile & tablet optimization", "Conversion-focused copy & UX design", "Sub-800ms page render speed"],
+    features: ["Custom high-tech visuals ", "Flawless mobile & tablet optimization", "Conversion-focused copy & UX design", "Sub-800ms page render speed"],
     badge: "CORE ENGINE",
     iconComponent: Layout
   },
