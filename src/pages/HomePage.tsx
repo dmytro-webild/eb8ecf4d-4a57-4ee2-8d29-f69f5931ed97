@@ -115,7 +115,7 @@ export default function HomePage() {
             {
               name: "Sopa De Res",
               price: "$15",
-              imageSrc: "https://picsum.photos/seed/1762155479/1200/800",
+              imageSrc: "https://images.pexels.com/photos/14179982/pexels-photo-14179982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "Sopa de res casera con elote y vegetales de estación"
             },
             {
