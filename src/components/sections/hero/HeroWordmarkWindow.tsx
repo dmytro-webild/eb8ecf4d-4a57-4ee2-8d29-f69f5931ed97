@@ -35,7 +35,7 @@ const HeroWordmarkWindow = ({
   description = "Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market.",
   primaryButton,
   secondaryButton,
-  imageSrc = "https://images.pexels.com/photos/1161929/pexels-photo-1161929.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  imageSrc = "https://images.pexels.com/photos/39694477/pexels-photo-39694477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   imageAlt = "",
   leftLabel = "/Next-Gen Web Engineering",
   rightLabel = "/Get Found Online",
