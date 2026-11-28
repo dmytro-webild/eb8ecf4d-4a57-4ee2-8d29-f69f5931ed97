@@ -33,7 +33,7 @@ export default function HomePage() {
           leftLabel="/Next-Gen Web Engineering"
           rightLabel="/Get Found Online"
           primaryButton={{
-            text: "Free Strategy Audit",
+            text: "try Free sample ",
             href: "#consultation"
           }}
           secondaryButton={{
