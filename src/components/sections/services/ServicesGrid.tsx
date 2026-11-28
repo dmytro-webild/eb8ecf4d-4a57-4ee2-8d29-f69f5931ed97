@@ -34,9 +34,9 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
   {
     id: "lead-automation",
     code: "03 // AUTOMATION",
-    title: "Automated 24/7 Lead & Booking Engines",
-    description: "Never miss a customer inquiry. Capture high-intent leads automatically around the clock with instant SMS alerts and calendar booking integration.",
-    features: ["24/7 online calendar scheduling", "Instant SMS & email lead notifications", "Multi-step smart intake forms", "Zapier & CRM workflow integration"],
+    title: "Personalized Shopify Website ",
+    description: "Get a Professional fully customized Shopify website designed to showcase your brand and turn visitors into customers. From personalized layouts and product pages to seamless shopping experinece.  ",
+    features: ["Ongoing website maintenance & technical support ", "Regular website updates &contet management ", "Product, pricing & inventory updates ", "Performance monitoring, security & website optimization "],
     badge: "24/7 SYSTEM",
     iconComponent: Calendar
   },
