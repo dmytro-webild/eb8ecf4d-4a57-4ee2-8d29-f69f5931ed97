@@ -36,6 +36,10 @@ export default function HomePage() {
             text: "Free Strategy Audit",
             href: "#consultation"
           }}
+          secondaryButton={{
+            text: "(800) 555-ALICE",
+            href: "tel:8005552542"
+          }}
           marquee={[
             "High-Converting Web Design",
             "Google Local 3-Pack SEO",
