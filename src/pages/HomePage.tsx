@@ -1,6 +1,7 @@
 import HeroWordmarkWindow from "@/components/sections/hero/HeroWordmarkWindow";
 import AboutScatteredPolaroids from "@/components/sections/about/AboutScatteredPolaroids";
-import ProductBestsellerTrack from "@/components/sections/product/ProductBestsellerTrack";
+import ServicesGrid from "@/components/sections/services/ServicesGrid";
+import PricingCards from "@/components/sections/pricing/PricingCards";
 import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand";
 import TestimonialVideoCoverflow from "@/components/sections/testimonial/TestimonialVideoCoverflow";
 import FaqSlashList from "@/components/sections/faq/FaqSlashList";
@@ -12,268 +13,236 @@ export default function HomePage() {
     <>
       <LoaderPanelFlick
         images={[
-          "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&w=1200"
+          "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&w=1200",
+          "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&w=1200",
+          "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&w=1200",
+          "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&w=1200",
+          "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&w=1200"
         ]}
-        label="/La Hacienda Restaurant"
-        caption="/Auténtica Comida Mexicana y Latina en Brookfield Plaza"
+        label="/NEXUS WEB LABS"
+        caption="/Futuristic Web Design & Local Search Domination"
       />
 
+      {/* Hero Section */}
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
-          title="La Hacienda"
-          description="Auténtica cocina mexicana y latina en Springfield, VA. Saborea nuestros famosos Tacos Al Carbón, Ceviche Mixto, Enchiladas caseras, Sopa De Res y Salmón con vegetales en un ambiente acogedor."
-          imageSrc="https://images.pexels.com/photos/27603257/pexels-photo-27603257.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Tacos al carbón y platillos tradicionales de La Hacienda Restaurant"
-          leftLabel="/7037 Brookfield Plaza #2918"
-          rightLabel="/Tel: (703) 866-0205"
+          title="NEXUS WEB LABS"
+          description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market."
+          imageSrc="https://images.pexels.com/photos/8171308/pexels-photo-8171308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageAlt="Futuristic high-tech web design agency workspace and digital dashboard"
+          leftLabel="/Next-Gen Web Engineering"
+          rightLabel="/Get Found Online"
           primaryButton={{
-            text: "Ver Menú & Ordenar",
-            href: "#product"
+            text: "Free Strategy Audit",
+            href: "#consultation"
           }}
           marquee={[
-            "Tacos Al Carbón",
-            "Ceviche Mixto",
-            "Sopa De Res",
-            "Enchiladas",
-            "Abierto hasta las 2 AM",
-            "Brookfield Plaza"
+            "High-Converting Web Design",
+            "Google Local 3-Pack SEO",
+            "Sub-800ms Load Speed",
+            "24/7 Automated Lead Capture",
+            "Next-Gen Digital Architecture"
           ]}
           introDelay={3}
           handoff
         />
       </div>
 
+      {/* Services Section */}
+      <div id="services" data-webild-section="ServicesGrid" data-webild-section-id="ServicesGrid-1" data-section="services">
+        <ServicesGrid
+          label="/Core Capabilities"
+          title="Engineering Local Market Domination"
+          description="Everything local service businesses need to outshine competitors, capture high-intent leads, and turn local Google search traffic into predictable revenue."
+        />
+      </div>
+
+      {/* Why Us / Process Section */}
       <div id="about" data-webild-section="AboutScatteredPolaroids" data-webild-section-id="AboutScatteredPolaroids-1" data-section="about">
         <AboutScatteredPolaroids
-          label="Nuestra Tradición"
-          title="Sabor auténtico, recetas caseras y la calidez de nuestra tierra en Springfield"
+          label="/Our High-Tech Process"
+          title="How we transform local business visibility into 3x lead volume"
           items={[
             {
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Tacos al carbón a la parrilla",
-              caption: "Tacos Al Carbón recién asados",
-              sticker: "Sazón Auténtico"
+              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Digital SEO audit and keyword strategy mapping",
+              caption: "1. Local Search Matrix & Competitor Audit",
+              sticker: "Search Matrix"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Ceviche mixto con aguacate",
-              caption: "Ceviche mixto de mariscos"
+              imageSrc: "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Futuristic website UI design and conversion architecture",
+              caption: "2. High-Tech Web UI & Conversion Architecture",
+              sticker: "Futuristic Design"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Sopa de res reconfortante",
-              caption: "Sopa De Res casera",
-              sticker: "Receta Familiar"
+              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Sub-second speed optimization and cloud engineering",
+              caption: "3. Sub-800ms Speed Engine & Mobile Optimization"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Salmón con vegetales",
-              caption: "Salmón a la plancha con vegetales"
+              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Automated booking integration and SMS lead routing",
+              caption: "4. Automated 24/7 Lead & Booking Engines",
+              sticker: "Automated Leads"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Ambiente familiar de La Hacienda",
-              caption: "Ambiente cálido y festivo"
+              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Google Maps rank domination and client growth dashboard",
+              caption: "5. Google Maps 3-Pack Rank Domination"
             }
           ]}
         />
       </div>
 
-      <div id="product" data-webild-section="ProductBestsellerTrack" data-webild-section-id="ProductBestsellerTrack-1" data-section="product" data-scene>
-        <ProductBestsellerTrack
-          label="/Menú & Destacados"
-          title="Especialidades de La Hacienda"
-          items={[
-            {
-              name: "Tacos Al Carbon",
-              price: "$14",
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
-              imageAlt: "Tacos al carbón con cilantro, cebollita y salsa casera"
-            },
-            {
-              name: "Ceviche Mixto",
-              price: "$16",
-              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
-              imageAlt: "Ceviche mixto de mariscos con limón y aguacate"
-            },
-            {
-              name: "Quesadilla de Queso",
-              price: "$10",
-              imageSrc: "https://images.pexels.com/photos/25635789/pexels-photo-25635789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Quesadilla dorada rellena de queso oaxaca fundido"
-            },
-            {
-              name: "Enchilada Pollo / Carne",
-              price: "$13",
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
-              imageAlt: "Enchiladas tradicionales bañadas en salsa verde o roja"
-            },
-            {
-              name: "Sopa De Res",
-              price: "$15",
-              imageSrc: "https://picsum.photos/seed/1762155479/1200/800",
-              imageAlt: "Sopa de res casera con elote y vegetales de estación"
-            },
-            {
-              name: "Salmon & Vegetables",
-              price: "$18",
-              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
-              imageAlt: "Salmón a la plancha acompañado de vegetales salteados"
-            },
-            {
-              name: "After All (Postres)",
-              price: "$7",
-              imageSrc: "https://picsum.photos/seed/495640143/1200/800",
-              imageAlt: "Postres tradicionales churros flan y tres leches"
-            }
-          ]}
-          button={{
-            text: "Ordenar o Llamar: (703) 866-0205",
-            href: "tel:7038660205"
-          }}
+      {/* Pricing Section */}
+      <div id="pricing" data-webild-section="PricingCards" data-webild-section-id="PricingCards-1" data-section="pricing">
+        <PricingCards
+          label="/Transparent Pricing"
+          title="Predictable Investment Built for Local ROI"
+          description="Clear, upfront packages with no hidden fees or lock-in contracts. Every plan is engineered to deliver high conversion rates and local search placement."
         />
       </div>
 
+      {/* Metrics / Impact Band */}
       <div id="metrics-sticker-band" data-webild-section="MetricsStickerBand" data-webild-section-id="MetricsStickerBand-1" data-section="metrics-sticker-band">
         <MetricsStickerBand
-          label="Servicio & Calidad"
-          title="Visítanos en Brookfield Plaza"
-          sticker="Abierto hasta las 2 AM"
+          label="/Proven Local Growth"
+          title="Engineered performance metrics for our local partners"
+          sticker="Sub-0.8s Load Speed"
           plainLabels
           maskReveal
-          ariaLabel="Detalles y estadísticas de La Hacienda Restaurant"
+          ariaLabel="Performance metrics and growth statistics for Nexus Web Labs"
           items={[
             {
-              value: "10-20",
-              prefix: "$",
-              label: "promedio por persona",
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=3",
-              imageAlt: "Tacos y platillos abundantes"
+              value: 310,
+              suffix: "%",
+              label: "Average increase in Google Maps search visibility",
+              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "High growth analytics chart"
             },
             {
-              value: "2 AM",
-              label: "cierre diario (abierto tarde)",
-              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
-              imageAlt: "Ambiente nocturno acogedor"
+              value: "0.8s",
+              label: "Average mobile page load speed (blazing fast)",
+              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Ultra-fast website code performance"
             },
             {
-              value: 110,
-              suffix: "+",
-              label: "reseñas de clientes en Maps",
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=3",
-              imageAlt: "Clientes disfrutando en el restaurante"
+              value: 4.2,
+              suffix: "x",
+              label: "Boost in monthly appointment & quote requests",
+              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Local business leads generated"
             },
             {
-              value: 4,
-              suffix: " opciones",
-              label: "Dine-in · Takeout · Delivery · Online",
-              imageSrc: "https://picsum.photos/seed/1970998775/1200/800",
-              imageAlt: "Servicio de mesa y pedidos para llevar"
+              value: "99.8%",
+              label: "Client retention rate across local service sectors",
+              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Long term client partnership"
             }
           ]}
         />
       </div>
 
+      {/* Testimonials Coverflow */}
       <div id="testimonial" data-webild-section="TestimonialVideoCoverflow" data-webild-section-id="TestimonialVideoCoverflow-1" data-section="testimonial">
         <TestimonialVideoCoverflow
-          label="Reseñas de Comensales"
-          title="Lo que opinan nuestros clientes"
+          label="/Client Success Stories"
+          title="What local business leaders say about Nexus"
           items={[
             {
-              name: "María G.",
-              caption: "Comensal frecuente",
-              quote: "Pedí el salmón con vegetales y estuvo delicioso, con un servicio excelente y amigable.",
-              imageSrc: "https://picsum.photos/seed/1846478234/1200/800",
-              imageAlt: "María G. cliente de La Hacienda Restaurant"
+              name: "Marcus Vance",
+              caption: "Owner, Vance Heating & Air",
+              quote: "Nexus redesigned our site with a sleek high-tech look and got us into the Google Local 3-Pack within 6 weeks. Our emergency service calls doubled!",
+              imageSrc: "https://images.pexels.com/photos/8482824/pexels-photo-8482824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Marcus Vance, HVAC company owner"
             },
             {
-              name: "Carlos R.",
-              caption: "Vecino de Springfield",
-              quote: "Los Tacos Al Carbón tienen ese sazón auténtico a la parrilla. De lejos el mejor lugar en Brookfield Plaza.",
-              imageSrc: "https://picsum.photos/seed/1180475394/1200/800",
-              imageAlt: "Carlos R."
+              name: "Dr. Elena Rostova",
+              caption: "Lead Dentist, Apex Dental Clinic",
+              quote: "The automated online booking and clean futuristic layout completely transformed patient onboarding. We get 25+ new patient bookings per week directly from search.",
+              imageSrc: "https://picsum.photos/seed/2000538050/1200/800",
+              imageAlt: "Dr. Elena Rostova"
             },
             {
-              name: "Sofía M.",
-              caption: "Fan de la comida mexicana",
-              quote: "El Ceviche Mixto y la Sopa De Res son espectaculares. Te atienden con una sonrisa desde que entras.",
-              imageSrc: "https://picsum.photos/seed/683098082/1200/800",
-              imageAlt: "Sofía M."
+              name: "Jason Thorne",
+              caption: "Managing Partner, Thorne Legal",
+              quote: "Our previous site looked stuck in 2010. Nexus delivered a confident, high-tech site that commands authority. Local consultations are up 180%.",
+              imageSrc: "https://picsum.photos/seed/291083330/1200/800",
+              imageAlt: "Jason Thorne"
             },
             {
-              name: "David P.",
-              caption: "Cenas nocturnas",
-              quote: "Excelente opción para cenar tarde ya que abren hasta las 2 AM. Los pedidos para llevar siempre salen a tiempo.",
-              imageSrc: "https://picsum.photos/seed/214799380/1200/800",
-              imageAlt: "David P."
+              name: "Samantha Reed",
+              caption: "Founder, Premier Auto Spa",
+              quote: "The sub-second speed and instant SMS lead routing mean we capture customers before our competitors even return their calls. Best investment we've made.",
+              imageSrc: "https://picsum.photos/seed/982443774/1200/800",
+              imageAlt: "Samantha Reed"
             },
             {
-              name: "Elena V.",
-              caption: "Reuniones familiares",
-              quote: "Las enchiladas de pollo y las quesadillas de queso son las preferidas de la familia. Porciones generosas por $10-$20.",
-              imageSrc: "https://picsum.photos/seed/1915948392/1200/800",
-              imageAlt: "Elena V."
+              name: "David Chen",
+              caption: "Director, Apex Roofing & Solar",
+              quote: "Transparent pricing, zero technical headaches, and real revenue results. If you want your local business to dominate online search, hire Nexus.",
+              imageSrc: "https://picsum.photos/seed/1659615294/1200/800",
+              imageAlt: "David Chen"
             }
           ]}
         />
       </div>
 
+      {/* FAQ Section */}
       <div id="faq-slash-list" data-webild-section="FaqSlashList" data-webild-section-id="FaqSlashList-1" data-section="faq-slash-list">
         <FaqSlashList
-          label="/Información Útil"
-          title="Preguntas frecuentes sobre La Hacienda"
-          description="Encuentra detalles sobre nuestra ubicación en Brookfield Plaza, horarios de atención, formas de pago y pedidos."
-          sticker="Brookfield Plaza"
+          label="/Frequently Asked Questions"
+          title="Everything you need to know about scaling online"
+          description="Have questions about our futuristic web design, local SEO tactics, pricing, or delivery timeline? Here are answers to common questions."
+          sticker="Guaranteed ROI"
           items={[
             {
-              title: "¿Dónde están ubicados exactamente?",
-              description: "Estamos en 7037 Brookfield Plaza #2918, Springfield, VA 22150 (dentro de Brookfield Plaza), con estacionamiento disponible."
+              title: "How fast will my new high-tech website go live?",
+              description: "Our standard delivery timeframe is 5 to 10 business days depending on your package. We handle design, copywriting, speed optimization, and initial Google indexation seamlessly."
             },
             {
-              title: "¿Cuáles son los horarios de atención y cierre?",
-              description: "Atendemos todos los días de la semana y permanecemos abiertos hasta las 2:00 AM para tus antojos nocturnos."
+              title: "How does Local SEO get my business found on Google Maps?",
+              description: "We optimize your site architecture, schema markup, Google Business Profile, and local citations targeting high-intent keywords in your city, pushing your business into the coveted Google Local 3-Pack."
             },
             {
-              title: "¿Cómo puedo hacer un pedido para llevar o a domicilio?",
-              description: "Puedes llamarnos al (703) 866-0205 o hacer tu pedido directamente desde nuestra web. Ofrecemos Dine-in, Takeout y Delivery."
+              title: "What makes your futuristic sites outperform standard templates?",
+              description: "Template sites are bloated, slow, and generic. Our custom futuristic sites are built on sub-second edge infrastructure with clear conversion paths, instant mobile responsiveness, and high-impact visual design."
             },
             {
-              title: "¿Cuál es el rango de precios por persona?",
-              description: "Nuestro rango de precios es de $10 a $20 por persona, ofreciendo platillos generosos y auténticos."
+              title: "Do I own my website, content, and domain completely?",
+              description: "Yes, 100%. You retain full ownership of all custom design assets, copy, code, and accounts with no restrictive lock-in or hostage fees."
             },
             {
-              title: "¿Cuáles son las especialidades recomendadas?",
-              description: "No te pierdas los Tacos Al Carbón, Ceviche Mixto, Enchiladas de Pollo o Carne, Sopa De Res y el Salmón con Vegetales."
+              title: "What is included in the Free Strategy Audit consultation?",
+              description: "We analyze your current website speed, local Google search standings, competitor rankings, and conversion roadblocks, delivering a step-by-step custom growth blueprint with zero obligation."
             }
           ]}
         />
       </div>
 
-      <div id="contact-reserve-form" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="contact-reserve-form">
+      {/* Consultation Section */}
+      <div id="consultation" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="consultation">
         <ContactReserveForm
-          label="Reservas & Contacto"
-          title="Reserva tu mesa u ordena por teléfono"
-          description="Visítanos en Brookfield Plaza o envíanos un mensaje para coordinar tu reserva o pedido para llevar."
-          submitText="Enviar mensaje / Reserva"
-          successText="¡Gracias! Te responderemos muy pronto para confirmar tu pedido o reserva."
+          label="/Clear Call to Action"
+          title="Schedule Your Free Strategy Audit & Web Consultation"
+          description="Ready to transform your online presence and dominate local search? Request your complimentary web & SEO audit below, and our team will get back to you in under 2 hours."
+          submitText="Claim Free Audit & Strategy Call"
+          successText="Thank you! Your free audit request has been received. A Nexus strategist will email your breakdown within 2 hours."
           details={[
-            "7037 Brookfield Plaza #2918, Springfield, VA 22150",
-            "Teléfono: (703) 866-0205",
-            "Abierto diariamente hasta las 2:00 AM",
-            "Promedio: $10 – $20 por persona | Dine-in · Takeout · Delivery"
+            "Direct Studio Line: (800) 555-NEXUS",
+            "Response Guarantee: Under 2 Hours (Mon-Sat)",
+            "Strategy Audit: 100% Free & Zero Obligation",
+            "Location: Serving High-Growth Local Businesses Nationwide"
           ]}
-          imageAlt="Comedor acogedor de La Hacienda Restaurant"
-          stickerText="La Hacienda · Springfield"
+          imageAlt="Nexus Web Labs strategy consultation and high-tech workspace"
+          stickerText="Nexus Web Labs · Growth Audit"
           labels={{
-            name: "Nombre completo",
-            email: "Correo electrónico",
-            date: "Fecha de reserva / visita",
-            guests: "Número de personas",
-            note: "Consulta o pedido especial"
+            name: "Your Full Name*",
+            email: "Business Email*",
+            date: "Preferred Consultation Date",
+            guests: "Current Monthly Website Visitors",
+            note: "Your Website URL, City & Business Goals*"
           }}
         />
       </div>

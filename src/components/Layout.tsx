@@ -7,36 +7,40 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="default" data-pattern="stripes">
       <header data-webild-section="Header">
         <NavbarSlashLinks
-          brand="La Hacienda Restaurant"
+          brand="NEXUS WEB LABS"
           navItems={[
             {
-              name: "Inicio",
-              href: "#hero"
+              name: "Services",
+              href: "#services"
             },
             {
-              name: "Nosotros",
+              name: "Process",
               href: "#about"
             },
             {
-              name: "Menú",
-              href: "#product"
+              name: "Pricing",
+              href: "#pricing"
             },
             {
-              name: "Reseñas",
+              name: "Results",
+              href: "#metrics-sticker-band"
+            },
+            {
+              name: "Reviews",
               href: "#testimonial"
             },
             {
-              name: "Preguntas",
+              name: "FAQ",
               href: "#faq-slash-list"
             },
             {
-              name: "Contacto",
-              href: "#contact-reserve-form"
+              name: "Consultation",
+              href: "#consultation"
             }
           ]}
           primaryButton={{
-            text: "Ordenar / Reservar",
-            href: "#contact-reserve-form"
+            text: "Free Strategy Audit",
+            href: "#consultation"
           }}
           introDelay={3}
         />
@@ -46,103 +50,101 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterWordmarkMarquee
-          wordmark="La Hacienda Restaurant"
-          stickerText="Sabor Tradicional · Springfield"
-          newsletterTitle="Recibe nuestras ofertas de la semana y nuevos platillos"
-          emailLabel="Correo electrónico*"
-          emailPlaceholder="tu-correo@ejemplo.com"
-          submitText="Suscribirse"
-          imageSrc="https://images.pexels.com/photos/38343418/pexels-photo-38343418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Platillos tradicionales en La Hacienda Restaurant"
-          caption="/7037 Brookfield Plaza #2918, Springfield, VA 22150"
+          wordmark="NEXUS WEB LABS"
+          stickerText="Futuristic Local Web Design · 3x Lead Growth"
+          newsletterTitle="Receive our monthly Local SEO & Web Conversion playbooks"
+          emailLabel="Business Email*"
+          emailPlaceholder="owner@yourcompany.com"
+          submitText="Get Growth Insights"
+          imageSrc="https://images.pexels.com/photos/33714894/pexels-photo-33714894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageAlt="Nexus Web Labs digital engineering studio setup"
+          caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
             {
-              title: "Ubicación",
+              title: "Core Solutions",
               items: [
                 {
-                  label: "7037 Brookfield Plaza #2918",
-                  href: "#contact-reserve-form"
+                  label: "High-Converting Custom Web Design",
+                  href: "#services"
                 },
                 {
-                  label: "Springfield, VA 22150",
-                  href: "#contact-reserve-form"
+                  label: "Google Maps & Local 3-Pack SEO",
+                  href: "#services"
                 },
                 {
-                  label: "Ubicados en Brookfield Plaza",
-                  href: "#contact-reserve-form"
+                  label: "Automated Booking & Lead Engine",
+                  href: "#services"
+                },
+                {
+                  label: "Sub-Second Speed Infrastructure",
+                  href: "#services"
                 }
               ]
             },
             {
-              title: "Horario",
+              title: "Industries Served",
               items: [
                 {
-                  label: "Lunes a Domingo: 10:00 AM - 2:00 AM"
+                  label: "Home Services & Contracting"
                 },
                 {
-                  label: "Abierto todos los días (Cierra 2 AM)"
+                  label: "Medical & Dental Clinics"
+                },
+                {
+                  label: "Legal & Professional Services"
+                },
+                {
+                  label: "Local Hospitality & Retail"
                 }
               ]
             },
             {
-              title: "Contacto",
+              title: "Consultation",
               items: [
                 {
-                  label: "Tel: (703) 866-0205",
-                  href: "tel:7038660205"
+                  label: "Schedule Free Web Audit",
+                  href: "#consultation"
                 },
                 {
-                  label: "Rango: $10–20 por persona"
+                  label: "Response Guarantee: < 2 Hours",
+                  href: "#consultation"
+                },
+                {
+                  label: "Zero Lock-In Contracts",
+                  href: "#pricing"
                 }
               ]
             },
             {
-              title: "Servicios",
+              title: "Navigation",
               items: [
                 {
-                  label: "Comer en el lugar (Dine-in)"
+                  label: "Services",
+                  href: "#services"
                 },
                 {
-                  label: "Para llevar (Takeout)"
-                },
-                {
-                  label: "Entrega a domicilio (Delivery)"
-                },
-                {
-                  label: "Pedidos en línea"
-                }
-              ]
-            },
-            {
-              title: "Navegación",
-              items: [
-                {
-                  label: "Inicio",
-                  href: "#hero"
-                },
-                {
-                  label: "Nosotros",
+                  label: "Our Process",
                   href: "#about"
                 },
                 {
-                  label: "Menú Destacado",
-                  href: "#product"
+                  label: "Pricing Plans",
+                  href: "#pricing"
                 },
                 {
-                  label: "Reseñas de Clientes",
-                  href: "#testimonial"
+                  label: "Client Results",
+                  href: "#metrics-sticker-band"
                 },
                 {
-                  label: "Reservas",
-                  href: "#contact-reserve-form"
+                  label: "Book Consultation",
+                  href: "#consultation"
                 }
               ]
             }
           ]}
-          copyright="© 2026 La Hacienda Restaurant. Todos los derechos reservados."
-          credit="La Hacienda Restaurant - Springfield, VA"
-          successText="¡Te has suscrito a las noticias de La Hacienda!"
-          ariaLabel="Pie de página de La Hacienda Restaurant"
+          copyright="© 2026 NEXUS WEB LABS. All rights reserved."
+          credit="NEXUS WEB LABS - Dominating Local Search with Futuristic Web Design"
+          successText="You're subscribed! Check your inbox for our local growth strategy guide."
+          ariaLabel="Nexus Web Labs footer"
         />
       </footer>
     </div>
