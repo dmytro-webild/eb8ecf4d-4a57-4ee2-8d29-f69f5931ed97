@@ -53,29 +53,29 @@ export default function HomePage() {
           title="Sabor auténtico, recetas caseras y la calidez de nuestra tierra en Springfield"
           items={[
             {
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Tacos al carbón a la parrilla",
               caption: "Tacos Al Carbón recién asados",
               sticker: "Sazón Auténtico"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Ceviche mixto con aguacate",
               caption: "Ceviche mixto de mariscos"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Sopa de res reconfortante",
               caption: "Sopa De Res casera",
               sticker: "Receta Familiar"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Salmón con vegetales",
               caption: "Salmón a la plancha con vegetales"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Ambiente familiar de La Hacienda",
               caption: "Ambiente cálido y festivo"
             }
@@ -91,13 +91,13 @@ export default function HomePage() {
             {
               name: "Tacos Al Carbon",
               price: "$14",
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Tacos al carbón con cilantro, cebollita y salsa casera"
             },
             {
               name: "Ceviche Mixto",
               price: "$16",
-              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/29188618/pexels-photo-29188618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Ceviche mixto de mariscos con limón y aguacate"
             },
             {
@@ -109,7 +109,7 @@ export default function HomePage() {
             {
               name: "Enchilada Pollo / Carne",
               price: "$13",
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Enchiladas tradicionales bañadas en salsa verde o roja"
             },
             {
@@ -121,7 +121,7 @@ export default function HomePage() {
             {
               name: "Salmon & Vegetables",
               price: "$18",
-              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/12431192/pexels-photo-12431192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Salmón a la plancha acompañado de vegetales salteados"
             },
             {
@@ -151,20 +151,20 @@ export default function HomePage() {
               value: "10-20",
               prefix: "$",
               label: "promedio por persona",
-              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/8230019/pexels-photo-8230019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=3",
               imageAlt: "Tacos y platillos abundantes"
             },
             {
               value: "2 AM",
               label: "cierre diario (abierto tarde)",
-              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/33886331/pexels-photo-33886331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Ambiente nocturno acogedor"
             },
             {
               value: 110,
               suffix: "+",
               label: "reseñas de clientes en Maps",
-              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/20051307/pexels-photo-20051307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=3",
               imageAlt: "Clientes disfrutando en el restaurante"
             },
             {
