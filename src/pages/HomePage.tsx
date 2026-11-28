@@ -68,7 +68,7 @@ export default function HomePage() {
           title="How we transform local business visibility into 3x lead volume"
           items={[
             {
-              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899292512-9ik9c0pg.png",
               imageAlt: "Digital SEO audit and keyword strategy mapping",
               caption: "1. Local Search Matrix & Competitor Audit",
               sticker: "Search Matrix"
