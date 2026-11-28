@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300..800&family=JetBrains+Mono:wght@400;500;600&family=Young+Serif&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300..800&family=JetBrains+Mono:wght@400;500;600&family=Young+Serif&family=DM+Sans:wght@400;500;600;700&family=Newsreader:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #7a4a00;
-  --primary-cta-text: #fbf6e8;
-  --secondary-cta: #f1e4c4;
-  --secondary-cta-text: #7a4a00;
-  --background-accent: #f1e4c4;
+  --primary-cta: #3d2f6b;
+  --primary-cta-text: #f6f4fa;
+  --secondary-cta: #e6e0f2;
+  --secondary-cta-text: #3d2f6b;
+  --background-accent: #e6e0f2;
 
-  --background: #fbf6e8;
-  --foreground: #7a4a00;
-  --card: #f6ecd0;
+  --background: #f6f4fa;
+  --foreground: #3d2f6b;
+  --card: #ebe6f5;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,25 +25,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #eee8d8;
-  --muted-foreground: #7d5114;
+  --muted: #ebe8f1;
+  --muted-foreground: #574a85;
   --accent: var(--background-accent);
-  --accent-foreground: #7a4a00;
-  --deep: #2e1e05;
-  --brand: #7a4a00;
-  --sand: #f1e4c4;
-  --deep-foreground: #fbf6e8;
+  --accent-foreground: #3d2f6b;
+  --deep: #1a1430;
+  --brand: #3d2f6b;
+  --sand: #e6e0f2;
+  --deep-foreground: #f6f4fa;
   --destructive: #ad0000;
   --destructive-foreground: #f8f5e9;
-  --border: #ece0c4;
-  --input: #7a4a00;
+  --border: #e1dbee;
+  --input: #3d2f6b;
   --ring: var(--primary-cta);
-  --tint-1: #f6ecd0;
-  --tint-2: #f4e6cc;
-  --tint-3: #eee8d8;
+  --tint-1: #ebe6f5;
+  --tint-2: #e8e3f3;
+  --tint-3: #ebe8f1;
 
-  --font-heading: "Young Serif", "Inter Tight", system-ui, -apple-system, sans-serif;
-  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-heading: "Newsreader", "Inter Tight", system-ui, -apple-system, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, sans-serif;
   --font-label: "JetBrains Mono", ui-monospace, monospace;
   --heading-weight: 400;
   --heading-tracking: -0.035em;
@@ -308,16 +308,16 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #f6ecd0;
+  --card: #ebe6f5;
   --card-foreground: var(--deep-foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: #131b2e;
   --secondary-foreground: var(--deep-foreground);
-  --muted: #eee8d8;
-  --muted-foreground: #7d5114;
-  --border: #ece0c4;
-  --input: #7a4a00;
+  --muted: #ebe8f1;
+  --muted-foreground: #574a85;
+  --border: #e1dbee;
+  --input: #3d2f6b;
   --ring: var(--primary-cta);
   background-color: var(--background);
   color: var(--foreground);
