@@ -64,7 +64,7 @@ export default function HomePage() {
           title="How we transform local business visibility into 3x lead volume"
           items={[
             {
-              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Digital SEO audit and keyword strategy mapping",
               caption: "1. Local Search Matrix & Competitor Audit",
               sticker: "Search Matrix"
@@ -76,18 +76,18 @@ export default function HomePage() {
               sticker: "Futuristic Design"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Sub-second speed optimization and cloud engineering",
               caption: "3. Sub-800ms Speed Engine & Mobile Optimization"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Automated booking integration and SMS lead routing",
               caption: "4. Automated 24/7 Lead & Booking Engines",
               sticker: "Automated Leads"
             },
             {
-              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
               imageAlt: "Google Maps rank domination and client growth dashboard",
               caption: "5. Google Maps 3-Pack Rank Domination"
             }
@@ -118,26 +118,26 @@ export default function HomePage() {
               value: 310,
               suffix: "%",
               label: "Average increase in Google Maps search visibility",
-              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "High growth analytics chart"
             },
             {
               value: "0.8s",
               label: "Average mobile page load speed (blazing fast)",
-              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Ultra-fast website code performance"
             },
             {
               value: 4.2,
               suffix: "x",
               label: "Boost in monthly appointment & quote requests",
-              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Local business leads generated"
             },
             {
               value: "99.8%",
               label: "Client retention rate across local service sectors",
-              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Long term client partnership"
             }
           ]}
