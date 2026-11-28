@@ -27,7 +27,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="Alice Web Design"
-          description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google, capture 3x more qualified leads, and dominate their local market."
+          description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google."
           imageSrc="https://images.pexels.com/photos/39205065/pexels-photo-39205065.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
           imageAlt="Modern aesthetic web design studio team collaborating on website projects"
           leftLabel="/Next-Gen Web Engineering"
@@ -37,7 +37,7 @@ export default function HomePage() {
             href: "#consultation"
           }}
           secondaryButton={{
-            text: "(800) 555-ALICE",
+            text: " (202)993 1781",
             href: "tel:8005552542"
           }}
           marquee={[
