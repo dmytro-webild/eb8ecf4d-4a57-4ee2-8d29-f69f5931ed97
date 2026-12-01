@@ -25,17 +25,17 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
   {
     id: "local-seo",
     code: "02 // SEARCH MATRIX",
-    title: "Automated 5- Star Review Booster. ",
-    description: "Automatically convert satisfied clients into 5- star Google Reviews. Supercharge your local reputation and trigger Google algorithm rank boosts. ",
-    features: ["Automated SMS review requests ", "Customer satisfaction filtering  ", "", ""],
+    title: "Automated 5-Star Review Booster",
+    description: "Automatically convert satisfied clients into 5-star Google Reviews. Supercharge your local reputation and trigger Google algorithm rank boosts.",
+    features: ["Automated SMS review requests", "Customer satisfaction filtering", "Google Local 3-Pack rank booster", "Reputation & rating monitoring"],
     badge: "HIGH ROI",
     iconComponent: Search
   },
   {
     id: "lead-automation",
     code: "03 // AUTOMATION",
-    title: "Personalized  Shopify Wensite ",
-    description: "Get a professional, fully customized website designed to showcase your brand and turn visitors into loyal customers. From personalized layouts and products pages to seamless shopping experince. ",
+    title: "Personalized Shopify & Web Engineering",
+    description: "Get a professional, fully customized website designed to showcase your brand and turn visitors into loyal customers. From personalized layouts and product pages to a seamless shopping experience.",
     features: ["Ongoing website maintenance & technical support", "Regular content management & updates", "Product, pricing & service updates", "Performance monitoring & security optimization"],
     badge: "24/7 SYSTEM",
     iconComponent: Calendar
@@ -128,7 +128,7 @@ export default function ServicesGrid({
                       Key Deliverables:
                     </p>
                     <ul className="space-y-2">
-                      {service.features.map((feat, fIdx) => (
+                      {service.features.filter((f) => f.trim() !== "").map((feat, fIdx) => (
                         <li key={fIdx} className="flex items-start text-xs font-sans text-foreground/90">
                           <CheckCircle2 className="size-3.5 text-primary shrink-0 mr-2 mt-0.5" />
                           <span>{feat}</span>
@@ -161,9 +161,6 @@ export default function ServicesGrid({
             <h4 className="font-heading text-xl text-foreground font-bold">
               Get a Customized Web & Local SEO Audit For Your Business
             </h4>
-            <p className="font-sans text-sm text-muted-foreground">
-              
-            </p>
           </div>
           <a
             href="#consultation"
