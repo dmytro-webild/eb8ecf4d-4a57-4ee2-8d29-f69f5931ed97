@@ -68,26 +68,26 @@ export default function HomePage() {
               value: 310,
               suffix: "%",
               label: "Average increase in Google Maps search visibility",
-              imageSrc: "https://images.pexels.com/photos/7698812/pexels-photo-7698812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098869520-nlosbv4c.jpg",
               imageAlt: "High growth analytics chart"
             },
             {
               value: "0.8s",
               label: "Average mobile page load speed (blazing fast)",
-              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098898267-obo57syl.jpg",
               imageAlt: "Ultra-fast website code performance"
             },
             {
               value: 4.2,
               suffix: "x",
               label: "Boost in monthly appointment & quote requests",
-              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098937704-k42edlw9.jpg",
               imageAlt: "Local business leads generated"
             },
             {
               value: "99.8%",
               label: "Client retention rate across local service sectors",
-              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098947206-woz6w087.jpg",
               imageAlt: "Long term client partnership"
             }
           ]}
