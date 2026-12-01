@@ -60,7 +60,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     tagline: "Comprehensive web & SEO ecosystem for multi-location & top market leaders.",
     price: "$500",
     period: "one-time flat investment",
-    setupFee: "Complete digital market takeover",
+    setupFee: "Great- impact visual storytellign. ",
     features: [
       "Video Editing & High-Tech Production",
       "Instagram Reels, TikTok & YouTube Shorts",
