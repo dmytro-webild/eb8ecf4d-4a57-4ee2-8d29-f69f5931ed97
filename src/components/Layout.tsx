@@ -48,6 +48,7 @@ export default function Layout() {
           wordmark="Alice Web Design"
           stickerText="Futuristic Local Web Design · 3x Lead Growth"
           newsletterTitle="Receive our monthly Local SEO & Web Conversion playbooks"
+          newsletterSubtitle="Actionable local SEO tactics & web conversion breakdowns delivered once a month."
           emailLabel="Business Email*"
           emailPlaceholder="owner@yourcompany.com"
           submitText="Get Growth Insights"
