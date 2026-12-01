@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Layout, Search, Zap, Calendar, ShieldCheck, BarChart3, ArrowRight, CheckCircle2 } from "lucide-react";
+import { Layout, Search, Calendar, ArrowRight, CheckCircle2 } from "lucide-react";
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
 
 export type ServiceItem = {
@@ -18,15 +18,15 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
     code: "01 // DESIGN ENGINE",
     title: "High-Converting Futuristic Web Design",
     description: "Sleek, modern web architecture engineered to convert local visitors into active inquiries. Built for mobile-first speed, flawless branding, and high market authority.",
-    features: ["Custom high-tech visuals ", "Flawless mobile & tablet optimization", "Conversion-focused copy & UX design", "Sub-800ms page render speed"],
+    features: ["Custom high-tech visuals", "Flawless mobile & tablet optimization", "Conversion-focused copy & UX design", "Sub-800ms page render speed"],
     badge: "CORE ENGINE",
     iconComponent: Layout
   },
   {
     id: "local-seo",
     code: "02 // SEARCH MATRIX",
-    title: "",
-    description: "",
+    title: "Google Maps & Local SEO Domination",
+    description: "Capture top placement on Google Local 3-Pack and rank for high-intent search terms across your service territory.",
     features: ["Google Business Profile optimization", "High-intent local keyword domination", "Geo-targeted service area pages", "Local citation & map pack sync"],
     badge: "HIGH ROI",
     iconComponent: Search
@@ -34,35 +34,11 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
   {
     id: "lead-automation",
     code: "03 // AUTOMATION",
-    title: "Personalized Shopify Website ",
-    description: "Get a Professional fully customized Shopify website designed to showcase your brand and turn visitors into customers. From personalized layouts and product pages to seamless shopping experinece.  ",
-    features: ["Ongoing website maintenance & technical support ", "Regular website updates &contet management ", "Product, pricing & inventory updates ", "Performance monitoring, security & website optimization "],
+    title: "Personalized Web & E-Commerce Systems",
+    description: "Get a professional, fully customized website designed to showcase your brand and turn visitors into loyal customers.",
+    features: ["Ongoing website maintenance & technical support", "Regular content management & updates", "Product, pricing & service updates", "Performance monitoring & security optimization"],
     badge: "24/7 SYSTEM",
     iconComponent: Calendar
-  },
-  {
-    id: "speed-cloud",
-    code: "04 // INFRASTRUCTURE",
-    title: "Sub-Second Speed & Edge Hosting",
-    description: "Deployed on global edge cloud networks guaranteeing load speeds under 0.8s, eliminating bounce rates, and boosting Google SEO rank factors.",
-    features: ["Sub-800ms mobile page load times", "Enterprise SSL & DDoS security shield", "Global CDN edge infrastructure", "99.99% uptime SLA guarantee"],
-    iconComponent: Zap
-  },
-  {
-    id: "reputation-booster",
-    code: "05 // REPUTATION",
-    title: "Automated 5-Star Review Booster",
-    description: "Automatically convert satisfied clients into 5-star Google reviews. Supercharge your local reputation and trigger Google algorithm rank boosts.",
-    features: ["Automated SMS review requests", "Direct Google Maps review syncing", "Customer satisfaction filtering", "Live review badges for your website"],
-    iconComponent: ShieldCheck
-  },
-  {
-    id: "growth-analytics",
-    code: "06 // ANALYTICS",
-    title: "Continuous Local Growth Analytics",
-    description: "Track real-time lead volume, call conversions, Google Maps keyword standings, and organic website growth with transparent monthly reporting.",
-    features: ["Live call & web lead dashboard", "Monthly local keyword tracking", "Conversion rate optimization tweaks", "Dedicated strategist support"],
-    iconComponent: BarChart3
   }
 ];
 
@@ -81,7 +57,7 @@ export default function ServicesGrid({
   services,
   ariaLabel = "Services section"
 }: ServicesGridProps) {
-  const displayServices = services || DEFAULT_SERVICES;
+  const displayServices = (services || DEFAULT_SERVICES).slice(0, 3);
 
   return (
     <section aria-label={ariaLabel} className="relative py-[var(--section-space)] px-[var(--gutter)] bg-background">
