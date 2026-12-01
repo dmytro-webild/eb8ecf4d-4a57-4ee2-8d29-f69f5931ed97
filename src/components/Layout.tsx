@@ -47,7 +47,7 @@ export default function Layout() {
         <FooterWordmarkMarquee
           wordmark="Alice Web Design"
           stickerText="Futuristic Local Web Design · 3x Lead Growth"
-          newsletterTitle=""
+          newsletterTitle="Receive our monthly Local SEO & Web Conversion playbooks"
           emailLabel="Business Email*"
           emailPlaceholder="owner@yourcompany.com"
           submitText="Get Growth Insights"
