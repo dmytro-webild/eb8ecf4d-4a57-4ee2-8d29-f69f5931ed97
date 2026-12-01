@@ -1,10 +1,10 @@
-import { useRef, useState, type FormEvent } from "react";
+import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
 import ToastedSticker from "@/components/kit/ToastedSticker";
+import { useSiteForm } from "@/components/kit/submitForm";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -15,6 +15,7 @@ type FooterWordmarkMarqueeProps = {
   wordmark?: string;
   stickerText?: string;
   newsletterTitle?: string;
+  newsletterSubtitle?: string;
   emailLabel?: string;
   emailPlaceholder?: string;
   submitText?: string;
@@ -41,6 +42,7 @@ const FooterWordmarkMarquee = ({
   wordmark = "Crumb & Butter",
   stickerText = "come say hi",
   newsletterTitle = "Newsletter",
+  newsletterSubtitle,
   emailLabel = "Email*",
   emailPlaceholder = "you@email.com",
   submitText = "Submit",
@@ -56,14 +58,9 @@ const FooterWordmarkMarquee = ({
 }: FooterWordmarkMarqueeProps) => {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLElement>(null);
-  const [sent, setSent] = useState(false);
+  const form = useSiteForm();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-25%"]);
-
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setSent(true);
-  };
 
   return (
     <footer ref={ref} aria-label={ariaLabel} className={cn("relative overflow-x-clip bg-background pb-8 pt-[var(--section-space)] text-foreground", className)}>
@@ -80,31 +77,76 @@ const FooterWordmarkMarquee = ({
           ))}
         </motion.div>
       </div>
-      <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] grid w-[var(--container)] grid-cols-1 gap-[clamp(3rem,5vw,5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
-        <div className="flex flex-col">
-          <h2 className="text-[length:var(--text-h3)]">{newsletterTitle}</h2>
-          <form onSubmit={onSubmit} className="mt-6 flex max-w-[34rem] flex-col gap-5">
-            <label className="flex flex-col gap-2">
-              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{emailLabel}</p>
-              <input
-                type="email"
-                name="email"
-                required
-                placeholder={emailPlaceholder}
-                className="w-full border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground focus:border-foreground"
-              />
-            </label>
-            <div className="flex flex-wrap items-center gap-4">
-              <button type="submit" className="btn-primary">
-                <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">{submitText}</p>
-              </button>
-              {sent && <p role="status" className="text-[length:var(--text-small)]">{successText}</p>}
-            </div>
-          </form>
+      <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,4vw,4rem)] lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1.8fr)]">
+        <div className="flex flex-col justify-between rounded-[var(--radius)] border border-border/80 bg-card/60 p-6 sm:p-8 backdrop-blur-sm shadow-sm">
+          <div>
+            <span className="inline-block font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent mb-2">
+              / Monthly Playbook
+            </span>
+            <h2 className="text-[length:var(--text-h3)] leading-tight font-heading text-foreground">
+              {newsletterTitle}
+            </h2>
+            {newsletterSubtitle && (
+              <p className="mt-2 text-sm text-muted-foreground">
+                {newsletterSubtitle}
+              </p>
+            )}
+
+            <form onSubmit={form.onSubmit} className="mt-6 flex flex-col gap-3">
+              {form.honeypot}
+              <div className="flex flex-col gap-1.5">
+                <label htmlFor="newsletter-email" className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                  {emailLabel}
+                </label>
+                <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+                  <input
+                    id="newsletter-email"
+                    type="email"
+                    name="email"
+                    required
+                    placeholder={emailPlaceholder}
+                    className="w-full rounded-[var(--radius)] border border-border bg-background px-4 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground"
+                  />
+                  <button
+                    type="submit"
+                    disabled={form.sending || form.sent}
+                    className="btn-primary shrink-0 justify-center min-h-[44px]"
+                  >
+                    <span className="btn-label font-mono text-xs uppercase tracking-[var(--label-tracking)]">
+                      {form.sending ? "Sending..." : form.sent ? "Subscribed!" : submitText}
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            {form.sent ? (
+              <p role="status" className="mt-3 font-mono text-xs text-emerald-500">
+                ✓ {successText}
+              </p>
+            ) : form.failed ? (
+              <p role="status" className="mt-3 font-mono text-xs text-destructive">
+                {form.error || "Failed to subscribe. Please try again."}
+              </p>
+            ) : (
+              <p className="mt-3 font-mono text-[11px] text-muted-foreground opacity-80">
+                Zero spam. High-impact local growth insights only.
+              </p>
+            )}
+          </div>
+
           {imageSrc && (
-            <div className="mt-[clamp(2rem,4vw,3.5rem)] max-w-[30rem]">
-              <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.15} className="aspect-[16/9] rounded-[var(--radius-image)]" />
-              {caption && <p className="mt-3 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{caption}</p>}
+            <div className="mt-6 overflow-hidden rounded-[var(--radius-image)] border border-border/50">
+              <img
+                src={imageSrc}
+                alt={imageAlt}
+                className="h-28 w-full object-cover opacity-90 transition-opacity hover:opacity-100"
+              />
+              {caption && (
+                <div className="bg-background/80 px-3 py-2 font-mono text-[11px] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                  {caption}
+                </div>
+              )}
             </div>
           )}
         </div>
