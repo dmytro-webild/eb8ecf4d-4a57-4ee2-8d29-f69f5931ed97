@@ -67,7 +67,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
       "Video Editing & Production. ",
       "Instagram Reels, TikTok & Youtube Shorts. ",
       "Color Grading & Audio Enhancement. ",
-      "Automated Competitor Rank Tracking Matrix",
+      "Engaging Captions & Animated Text. ",
       "Monthly Conversion Rate Optimization",
       "VIP Concierge 1-Hour Change Requests"
     ],
