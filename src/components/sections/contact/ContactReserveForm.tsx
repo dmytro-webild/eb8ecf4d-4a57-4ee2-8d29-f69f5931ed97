@@ -81,7 +81,7 @@ const ContactReserveForm = ({
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 text-xs font-mono text-foreground hover:border-primary/50 transition-colors"
             >
               <Mail className="size-3.5 text-primary shrink-0" />
-              <span>hello@alicewebdesign.com</span>
+              <span>alicepricelevi@gmail.com</span>
             </a>
             <div className="inline-flex items-center gap-2 rounded-lg border border-primary/20 bg-primary/5 px-3.5 py-2 text-xs font-mono text-primary">
               <Clock className="size-3.5 shrink-0" />
