@@ -65,7 +65,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     setupFee: "Complete digital market takeover",
     features: [
       "Video Editing & Production. ",
-      "Multi-City Google Maps 3-Pack Dominance",
+      "Instagram Reels, TikTok & Youtube Shorts. ",
       "AI Lead Qualification & Automated SMS Bot",
       "Automated Competitor Rank Tracking Matrix",
       "Monthly Conversion Rate Optimization",
