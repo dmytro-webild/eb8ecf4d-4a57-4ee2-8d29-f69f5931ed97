@@ -34,8 +34,8 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
   {
     id: "lead-automation",
     code: "03 // AUTOMATION",
-    title: "Personalized Web & E-Commerce Systems",
-    description: "Get a professional, fully customized website designed to showcase your brand and turn visitors into loyal customers.",
+    title: "Personalized  Shopify Wensite ",
+    description: "Get a professional, fully customized website designed to showcase your brand and turn visitors into loyal customers. From personalized layouts and products pages to seamless shopping experince. ",
     features: ["Ongoing website maintenance & technical support", "Regular content management & updates", "Product, pricing & service updates", "Performance monitoring & security optimization"],
     badge: "24/7 SYSTEM",
     iconComponent: Calendar
