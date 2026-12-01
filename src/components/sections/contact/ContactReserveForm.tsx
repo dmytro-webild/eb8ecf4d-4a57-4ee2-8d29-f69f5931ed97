@@ -77,7 +77,7 @@ const ContactReserveForm = ({
               <span>(202) 993-1781</span>
             </a>
             <a
-              href="mailto:hello@alicewebdesign.com"
+              href="mailto:alicepricelevi@gmail.com"
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 text-xs font-mono text-foreground hover:border-primary/50 transition-colors"
             >
               <Mail className="size-3.5 text-primary shrink-0" />
