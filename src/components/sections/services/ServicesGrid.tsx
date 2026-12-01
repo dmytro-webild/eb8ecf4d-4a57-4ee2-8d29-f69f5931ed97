@@ -162,7 +162,7 @@ export default function ServicesGrid({
               Get a Customized Web & Local SEO Audit For Your Business
             </h4>
             <p className="font-sans text-sm text-muted-foreground">
-              We analyze your current Google position, site speed, and conversion gaps in under 2 hours.
+              
             </p>
           </div>
           <a
