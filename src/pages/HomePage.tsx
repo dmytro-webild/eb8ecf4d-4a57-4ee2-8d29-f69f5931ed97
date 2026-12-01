@@ -24,7 +24,7 @@ export default function HomePage() {
           }}
           secondaryButton={{
             text: "(202) 993-1781",
-            href: "tel:8005552542"
+            href: "tel:2029931781"
           }}
           marquee={[
             "High-Converting Web Design",
@@ -165,7 +165,7 @@ export default function HomePage() {
             },
             {
               title: "Do I own my website, content, and domain completely?",
-              description: "Yes, 100%. You retain full ownership of the website, We provide ongoing website maintenance, basic content updates, performance monitoring and technical support to keep your online presence fresh, secure, and up to date.  "
+              description: "Yes, 100%. You retain full ownership of all custom website code, design assets, and domain rights with zero lock-in contracts."
             }
           ]}
         />
@@ -179,19 +179,12 @@ export default function HomePage() {
           description="Ready to transform your online presence and dominate local search? Request your complimentary web & SEO audit below, and our team will get back to you in under 2 hours."
           submitText="Claim Free Audit & Strategy Call"
           successText="Thank you! Your free audit request has been received. An Alice Web Design strategist will email your breakdown within 2 hours."
-          details={[
-            "Direct Studio Line: (800) 555-ALICE",
-            "Response Guarantee: Under 2 Hours (Mon-Sat)",
-            "Strategy Audit: 100% Free & Zero Obligation",
-            "Location: Serving High-Growth Local Businesses Nationwide"
-          ]}
           imageAlt="Alice Web Design strategy consultation and high-tech workspace"
           stickerText="Alice Web Design · Growth Audit"
           labels={{
             name: "Your Full Name*",
             email: "Business Email*",
-            date: "Preferred Consultation Date",
-            guests: "Current Monthly Website Visitors",
+            phone: "Phone Number*",
             note: "Your Website URL, City & Business Goals*"
           }}
         />
