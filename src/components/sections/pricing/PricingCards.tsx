@@ -58,9 +58,9 @@ const DEFAULT_PLANS: PricingPlan[] = [
   },
   {
     id: "dominator",
-    name: "Market Dominator",
+    name: "Video Content Engine. ",
     tagline: "Comprehensive web & SEO ecosystem for multi-location & top market leaders.",
-    price: "$4,990",
+    price: "$500",
     period: "one-time flat investment",
     setupFee: "Complete digital market takeover",
     features: [
