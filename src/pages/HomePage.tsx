@@ -165,7 +165,7 @@ export default function HomePage() {
             },
             {
               title: "Do I own my website, content, and domain completely?",
-              description: "Yes, 100%. You retain full ownership of all custom design assets, copy, code, and accounts with no restrictive lock-in or hostage fees."
+              description: "Yes, 100%. You retain full ownership of the website, We provide ongoing website maintenance, basic content updates, performance monitoring and technical support to keep your online presence fresh, secure, and up to date.  "
             }
           ]}
         />
