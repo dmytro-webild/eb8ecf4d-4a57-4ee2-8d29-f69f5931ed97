@@ -69,7 +69,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
       "Color Grading & Audio Enhancement. ",
       "Engaging Captions & Animated Text. ",
       "Brand- Aligned Visual Identity.  ",
-      "VIP Concierge 1-Hour Change Requests"
+      ""
     ],
     ctaText: "Claim Market Dominator",
     ctaHref: "#consultation"
