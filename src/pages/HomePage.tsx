@@ -6,23 +6,10 @@ import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand
 import TestimonialVideoCoverflow from "@/components/sections/testimonial/TestimonialVideoCoverflow";
 import FaqSlashList from "@/components/sections/faq/FaqSlashList";
 import ContactReserveForm from "@/components/sections/contact/ContactReserveForm";
-import LoaderPanelFlick from "@/components/loaders/LoaderPanelFlick";
 
 export default function HomePage() {
   return (
     <>
-      <LoaderPanelFlick
-        images={[
-          "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&w=1200",
-          "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&w=1200"
-        ]}
-        label="/Alice Web Design"
-        caption="/Futuristic Web Design & Local Search Domination"
-      />
-
       {/* Hero Section */}
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
@@ -47,8 +34,6 @@ export default function HomePage() {
             "24/7 Automated Lead Capture",
             "Next-Gen Digital Architecture"
           ]}
-          introDelay={3}
-          handoff
         />
       </div>
 
