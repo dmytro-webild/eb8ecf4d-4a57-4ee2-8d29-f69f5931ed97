@@ -29,7 +29,6 @@ const DEFAULT_PLANS: PricingPlan[] = [
       "Google Business Profile Setup & Sync",
       "Sub-800ms Mobile Speed Infrastructure",
       "Lead Capture Form & Instant Email Alert",
-      "",
       "Standard 5-10 Day Delivery Guarantee"
     ],
     ctaText: "Select Starter Plan",
@@ -37,7 +36,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
   },
   {
     id: "growth",
-    name: "Growth Engine & Shopify Store Management. ",
+    name: "Growth Engine",
     tagline: "High-converting web design & complete Google Local 3-Pack rank dominance.",
     price: "$1,000",
     period: "one-time flat investment",
@@ -46,7 +45,6 @@ const DEFAULT_PLANS: PricingPlan[] = [
     isPopular: true,
     features: [
       "Futuristic Web Architecture",
-      "",
       "Automated 24/7 Calendar & SMS Lead Booking",
       "Automated 5-Star Google Review Booster",
       "Sub-800ms Speed & Schema Markup",
@@ -58,18 +56,17 @@ const DEFAULT_PLANS: PricingPlan[] = [
   },
   {
     id: "dominator",
-    name: "Video Content Engine. ",
+    name: "Video & Content Engine",
     tagline: "Comprehensive web & SEO ecosystem for multi-location & top market leaders.",
-    price: "$500",
+    price: "$2,500",
     period: "one-time flat investment",
     setupFee: "Complete digital market takeover",
     features: [
-      "Video Editing & Production. ",
-      "Instagram Reels, TikTok & Youtube Shorts. ",
-      "Color Grading & Audio Enhancement. ",
-      "Engaging Captions & Animated Text. ",
-      "Brand- Aligned Visual Identity.  ",
-      ""
+      "Video Editing & High-Tech Production",
+      "Instagram Reels, TikTok & YouTube Shorts",
+      "Color Grading & Audio Enhancement",
+      "Engaging Captions & Animated Text",
+      "Brand-Aligned Visual Identity"
     ],
     ctaText: "Claim Market Dominator",
     ctaHref: "#consultation"
@@ -183,7 +180,7 @@ export default function PricingCards({
                     Included Capabilities:
                   </p>
                   <ul className="space-y-3">
-                    {plan.features.map((feature, fIdx) => (
+                    {plan.features.filter((f) => f.trim() !== "").map((feature, fIdx) => (
                       <li key={fIdx} className="flex items-start text-xs font-sans text-foreground/90">
                         <Check className="size-4 text-primary shrink-0 mr-2 mt-0.5" />
                         <span className="leading-tight">{feature}</span>

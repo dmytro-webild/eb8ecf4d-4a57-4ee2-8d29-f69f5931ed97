@@ -19,11 +19,11 @@ export default function HomePage() {
           leftLabel="/Next-Gen Web Engineering"
           rightLabel="/Get Found Online"
           primaryButton={{
-            text: "try Free sample ",
+            text: "Try Free Sample",
             href: "#consultation"
           }}
           secondaryButton={{
-            text: " (202)993 1781",
+            text: "(202) 993-1781",
             href: "tel:8005552542"
           }}
           marquee={[
