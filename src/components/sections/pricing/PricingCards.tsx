@@ -57,7 +57,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
   {
     id: "dominator",
     name: "Video & Content Engine",
-    tagline: "Comprehensive web & SEO ecosystem for multi-location & top market leaders.",
+    tagline: "Video Editing and content creation for your business and creators looking to stand out in the digital world. ",
     price: "$500",
     period: "one-time flat investment",
     setupFee: "Great- impact visual storytellign. ",
