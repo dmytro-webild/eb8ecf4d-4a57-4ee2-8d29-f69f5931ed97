@@ -103,7 +103,7 @@ export default function Layout() {
               ]
             },
             {
-              title: "Industries Served",
+              title: "",
               items: [
                 {
                   label: "Home Services & Contracting"
