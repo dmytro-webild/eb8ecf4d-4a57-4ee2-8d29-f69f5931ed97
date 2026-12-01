@@ -10,6 +10,14 @@ export default function Layout() {
           brand="Alice Web Design"
           navItems={[
             {
+              name: "Core Solutions",
+              href: "#solutions"
+            },
+            {
+              name: "Industries Served",
+              href: "#industries"
+            },
+            {
               name: "Consultation",
               href: "#consultation"
             }
@@ -36,6 +44,19 @@ export default function Layout() {
           caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
             {
+              title: "Solutions & Sectors",
+              items: [
+                {
+                  label: "Core Solutions",
+                  href: "#solutions"
+                },
+                {
+                  label: "Industries Served",
+                  href: "#industries"
+                }
+              ]
+            },
+            {
               title: "Consultation",
               items: [
                 {
@@ -44,15 +65,6 @@ export default function Layout() {
                 },
                 {
                   label: "Response Guarantee: < 2 Hours",
-                  href: "#consultation"
-                }
-              ]
-            },
-            {
-              title: "Navigation",
-              items: [
-                {
-                  label: "Book Consultation",
                   href: "#consultation"
                 }
               ]
