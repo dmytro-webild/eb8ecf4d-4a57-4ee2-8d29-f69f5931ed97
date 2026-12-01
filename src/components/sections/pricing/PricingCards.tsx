@@ -37,15 +37,15 @@ const DEFAULT_PLANS: PricingPlan[] = [
   },
   {
     id: "growth",
-    name: "Growth Engine",
+    name: "Growth Engine & Shopify Store Management. ",
     tagline: "High-converting web design & complete Google Local 3-Pack rank dominance.",
-    price: "$2,890",
+    price: "$1,000",
     period: "one-time flat investment",
     setupFee: "Most popular choice for local growth",
     badge: "RECOMMENDED // BEST VALUE",
     isPopular: true,
     features: [
-      "10-Page Futuristic Web Architecture",
+      "10-Page Futu",
       "Google Maps 3-Pack SEO Domination",
       "Automated 24/7 Calendar & SMS Lead Booking",
       "Automated 5-Star Google Review Booster",
