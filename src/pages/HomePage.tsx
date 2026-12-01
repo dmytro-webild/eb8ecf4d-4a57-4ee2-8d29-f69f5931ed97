@@ -1,8 +1,176 @@
+import HeroWordmarkWindow from "@/components/sections/hero/HeroWordmarkWindow";
+import ServicesGrid from "@/components/sections/services/ServicesGrid";
+import PricingCards from "@/components/sections/pricing/PricingCards";
+import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand";
+import TestimonialVideoCoverflow from "@/components/sections/testimonial/TestimonialVideoCoverflow";
+import FaqSlashList from "@/components/sections/faq/FaqSlashList";
 import ContactReserveForm from "@/components/sections/contact/ContactReserveForm";
 
 export default function HomePage() {
   return (
     <>
+      {/* Hero Section */}
+      <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
+        <HeroWordmarkWindow
+          title="Alice Web Design"
+          description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google."
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png"
+          imageAlt="Modern aesthetic web design studio team collaborating on website projects"
+          leftLabel="/Next-Gen Web Engineering"
+          rightLabel="/Get Found Online"
+          primaryButton={{
+            text: "Try Free Sample",
+            href: "#consultation"
+          }}
+          secondaryButton={{
+            text: "(202) 993-1781",
+            href: "tel:2029931781"
+          }}
+          marquee={[
+            "High-Converting Web Design",
+            "Google Local 3-Pack SEO",
+            "Sub-800ms Load Speed",
+            "24/7 Automated Lead Capture",
+            "Next-Gen Digital Architecture"
+          ]}
+        />
+      </div>
+
+      {/* Services Section */}
+      <div id="services" data-webild-section="ServicesGrid" data-webild-section-id="ServicesGrid-1" data-section="services">
+        <ServicesGrid
+          label="/Core Capabilities"
+          title="Engineering Local Market Domination"
+          description="Everything local service businesses need to outshine competitors, capture high-intent leads, and turn local Google search traffic into predictable revenue."
+        />
+      </div>
+
+      {/* Pricing Section */}
+      <div id="pricing" data-webild-section="PricingCards" data-webild-section-id="PricingCards-1" data-section="pricing">
+        <PricingCards
+          label="/Transparent Pricing"
+          title="Predictable Investment Built for Local ROI"
+          description="Clear, upfront packages with no hidden fees or lock-in contracts. Every plan is engineered to deliver high conversion rates and local search placement."
+        />
+      </div>
+
+      {/* Metrics / Impact Band */}
+      <div id="metrics-sticker-band" data-webild-section="MetricsStickerBand" data-webild-section-id="MetricsStickerBand-1" data-section="metrics-sticker-band">
+        <MetricsStickerBand
+          label="/Proven Local Growth"
+          title="Engineered performance metrics for our local partners"
+          sticker="Sub-0.8s Load Speed"
+          plainLabels
+          maskReveal
+          ariaLabel="Performance metrics and growth statistics for Alice Web Design"
+          items={[
+            {
+              value: "90%",
+              label: "Average increase in Google Maps search visibility",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098869520-nlosbv4c.jpg",
+              imageAlt: "High growth analytics chart"
+            },
+            {
+              value: "0.8s",
+              label: "Average mobile page load speed (blazing fast)",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098898267-obo57syl.jpg",
+              imageAlt: "Ultra-fast website code performance"
+            },
+            {
+              value: 4.2,
+              suffix: "x",
+              label: "Boost in monthly appointment & quote requests",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098937704-k42edlw9.jpg",
+              imageAlt: "Local business leads generated"
+            },
+            {
+              value: "99.8%",
+              label: "Client retention rate across local service sectors",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098947206-woz6w087.jpg",
+              imageAlt: "Long term client partnership"
+            }
+          ]}
+        />
+      </div>
+
+      {/* Testimonials Coverflow */}
+      <div id="testimonial" data-webild-section="TestimonialVideoCoverflow" data-webild-section-id="TestimonialVideoCoverflow-1" data-section="testimonial">
+        <TestimonialVideoCoverflow
+          label="/Client Success Stories"
+          title="What local business leaders say about Alice Web Design"
+          items={[
+            {
+              name: "Marcus Vance",
+              caption: "Owner, Vance Heating & Air",
+              quote: "Alice Web Design redesigned our site with a sleek high-tech look and got us into the Google Local 3-Pack within 6 weeks. Our emergency service calls doubled!",
+              result: "Emergency Calls Doubled in 6 Weeks",
+              industry: "HVAC & Climate Services",
+              rating: 5
+            },
+            {
+              name: "Dr. Elena Rostova",
+              caption: "Lead Dentist, Apex Dental Clinic",
+              quote: "The automated online booking and clean futuristic layout completely transformed patient onboarding. We get 25+ new patient bookings per week directly from search.",
+              result: "25+ New Patient Bookings / Week",
+              industry: "Medical & Dental Practice",
+              rating: 5
+            },
+            {
+              name: "Jason Thorne",
+              caption: "Managing Partner, Thorne Legal",
+              quote: "Our previous site looked stuck in 2010. Alice Web Design delivered a confident, high-tech site that commands authority. Local consultations are up 180%.",
+              result: "+180% Local Consultations",
+              industry: "Legal & Professional Services",
+              rating: 5
+            },
+            {
+              name: "Samantha Reed",
+              caption: "Founder, Premier Auto Spa",
+              quote: "The sub-second speed and instant SMS lead routing mean we capture customers before our competitors even return their calls. Best investment we've made.",
+              result: "Sub-Second Lead Routing",
+              industry: "Automotive & Detailing",
+              rating: 5
+            },
+            {
+              name: "David Chen",
+              caption: "Director, Apex Roofing & Solar",
+              quote: "Transparent pricing, zero technical headaches, and real revenue results. If you want your local business to dominate online search, hire Alice Web Design.",
+              result: "Top Search Rank Dominance",
+              industry: "Roofing & Renewable Energy",
+              rating: 5
+            }
+          ]}
+        />
+      </div>
+
+      {/* FAQ Section */}
+      <div id="faq-slash-list" data-webild-section="FaqSlashList" data-webild-section-id="FaqSlashList-1" data-section="faq-slash-list">
+        <FaqSlashList
+          label="/Frequently Asked Questions"
+          title="Everything you need to know about scaling online"
+          description="Have questions about our futuristic web design, local SEO tactics, pricing, or delivery timeline? Here are answers to common questions."
+          sticker="Guaranteed ROI"
+          items={[
+            {
+              title: "How fast will my new high-tech website go live?",
+              description: "Our standard delivery timeframe is 5 to 10 business days depending on your package. We handle design, copywriting, speed optimization, and initial Google indexation seamlessly."
+            },
+            {
+              title: "How does Local SEO get my business found on Google Maps?",
+              description: "We optimize your site architecture, schema markup, Google Business Profile, and local citations targeting high-intent keywords in your city, pushing your business into the coveted Google Local 3-Pack."
+            },
+            {
+              title: "What makes your futuristic sites outperform standard templates?",
+              description: "Template sites are bloated, slow, and generic. Our custom futuristic sites are built on sub-second edge infrastructure with clear conversion paths, instant mobile responsiveness, and high-impact visual design."
+            },
+            {
+              title: "Do I own my website, content, and domain completely?",
+              description: "Yes, 100%. You retain full ownership of all custom website code, design assets, and domain rights with zero lock-in contracts."
+            }
+          ]}
+        />
+      </div>
+
       {/* Consultation Section */}
       <div id="consultation" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="consultation">
         <ContactReserveForm

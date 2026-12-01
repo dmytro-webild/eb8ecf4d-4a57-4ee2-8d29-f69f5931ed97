@@ -10,6 +10,26 @@ export default function Layout() {
           brand="Alice Web Design"
           navItems={[
             {
+              name: "Services",
+              href: "#services"
+            },
+            {
+              name: "Pricing",
+              href: "#pricing"
+            },
+            {
+              name: "Results",
+              href: "#metrics-sticker-band"
+            },
+            {
+              name: "Reviews",
+              href: "#testimonial"
+            },
+            {
+              name: "FAQ",
+              href: "#faq-slash-list"
+            },
+            {
               name: "Consultation",
               href: "#consultation"
             }
@@ -36,6 +56,44 @@ export default function Layout() {
           caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
             {
+              title: "Core Solutions",
+              items: [
+                {
+                  label: "High-Converting Custom Web Design",
+                  href: "#services"
+                },
+                {
+                  label: "Google Maps & Local 3-Pack SEO",
+                  href: "#services"
+                },
+                {
+                  label: "Automated Booking & Lead Engine",
+                  href: "#services"
+                },
+                {
+                  label: "Sub-Second Speed Infrastructure",
+                  href: "#services"
+                }
+              ]
+            },
+            {
+              title: "Industries Served",
+              items: [
+                {
+                  label: "Home Services & Contracting"
+                },
+                {
+                  label: "Medical & Dental Clinics"
+                },
+                {
+                  label: "Legal & Professional Services"
+                },
+                {
+                  label: "Local Hospitality & Retail"
+                }
+              ]
+            },
+            {
               title: "Consultation",
               items: [
                 {
@@ -45,12 +103,28 @@ export default function Layout() {
                 {
                   label: "Response Guarantee: < 2 Hours",
                   href: "#consultation"
+                },
+                {
+                  label: "Zero Lock-In Contracts",
+                  href: "#pricing"
                 }
               ]
             },
             {
               title: "Navigation",
               items: [
+                {
+                  label: "Services",
+                  href: "#services"
+                },
+                {
+                  label: "Pricing Plans",
+                  href: "#pricing"
+                },
+                {
+                  label: "Client Results",
+                  href: "#metrics-sticker-band"
+                },
                 {
                   label: "Book Consultation",
                   href: "#consultation"
