@@ -208,29 +208,6 @@ export default function PricingCards({
             </motion.div>
           ))}
         </div>
-
-        {/* Guarantee Banner */}
-        <div className="mt-12 p-6 rounded-[var(--radius-card)] bg-tint-1/50 border border-border/80 text-center flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3 text-left">
-            <div className="size-10 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center text-primary shrink-0">
-              <ShieldCheck className="size-5" />
-            </div>
-            <div>
-              <p className="font-heading text-sm text-foreground font-bold">
-                100% Risk-Free Guarantee
-              </p>
-              <p className="font-sans text-xs text-muted-foreground">
-                If your site doesn't pass Google PageSpeed indexation benchmarks, we work for free until it does.
-              </p>
-            </div>
-          </div>
-          <a
-            href="#consultation"
-            className="btn-secondary text-xs shrink-0 font-mono uppercase tracking-wider"
-          >
-            <span className="btn-label">Questions? Speak With A Strategist</span>
-          </a>
-        </div>
       </div>
     </section>
   );
