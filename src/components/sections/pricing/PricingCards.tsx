@@ -68,7 +68,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
       "Instagram Reels, TikTok & Youtube Shorts. ",
       "Color Grading & Audio Enhancement. ",
       "Engaging Captions & Animated Text. ",
-      "Monthly Conversion Rate Optimization",
+      "Brand- Aligned Visual Identity.  ",
       "VIP Concierge 1-Hour Change Requests"
     ],
     ctaText: "Claim Market Dominator",
