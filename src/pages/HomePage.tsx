@@ -167,10 +167,6 @@ export default function HomePage() {
             {
               title: "Do I own my website, content, and domain completely?",
               description: "Yes, 100%. You retain full ownership of all custom design assets, copy, code, and accounts with no restrictive lock-in or hostage fees."
-            },
-            {
-              title: "What is included in the Free Strategy Audit consultation?",
-              description: "We analyze your current website speed, local Google search standings, competitor rankings, and conversion roadblocks, delivering a step-by-step custom growth blueprint with zero obligation."
             }
           ]}
         />
