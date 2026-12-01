@@ -56,23 +56,48 @@ export default function Layout() {
           caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
             {
-              title: "Core Solutions",
+              title: "Navigation",
               items: [
                 {
-                  label: "High-Converting Custom Web Design",
+                  label: "Services",
                   href: "#services"
                 },
                 {
-                  label: "Google Maps & Local 3-Pack SEO",
-                  href: "#services"
+                  label: "Pricing Plans",
+                  href: "#pricing"
                 },
                 {
-                  label: "Automated Booking & Lead Engine",
-                  href: "#services"
+                  label: "Client Results",
+                  href: "#metrics-sticker-band"
                 },
                 {
-                  label: "Sub-Second Speed Infrastructure",
-                  href: "#services"
+                  label: "Reviews & Stories",
+                  href: "#testimonial"
+                },
+                {
+                  label: "FAQ",
+                  href: "#faq-slash-list"
+                }
+              ]
+            },
+            {
+              title: "Consultation",
+              items: [
+                {
+                  label: "Free Web & SEO Audit",
+                  href: "#consultation"
+                },
+                {
+                  label: "Call (202) 993-1781",
+                  href: "tel:2029931781"
+                },
+                {
+                  label: "Response < 2 Hours",
+                  href: "#consultation"
+                },
+                {
+                  label: "Zero Lock-In Contracts",
+                  href: "#pricing"
                 }
               ]
             },
@@ -90,44 +115,6 @@ export default function Layout() {
                 },
                 {
                   label: "Local Hospitality & Retail"
-                }
-              ]
-            },
-            {
-              title: "Consultation",
-              items: [
-                {
-                  label: "Schedule Free Web Audit",
-                  href: "#consultation"
-                },
-                {
-                  label: "Response Guarantee: < 2 Hours",
-                  href: "#consultation"
-                },
-                {
-                  label: "Zero Lock-In Contracts",
-                  href: "#pricing"
-                }
-              ]
-            },
-            {
-              title: "Navigation",
-              items: [
-                {
-                  label: "Services",
-                  href: "#services"
-                },
-                {
-                  label: "Pricing Plans",
-                  href: "#pricing"
-                },
-                {
-                  label: "Client Results",
-                  href: "#metrics-sticker-band"
-                },
-                {
-                  label: "Book Consultation",
-                  href: "#consultation"
                 }
               ]
             }
