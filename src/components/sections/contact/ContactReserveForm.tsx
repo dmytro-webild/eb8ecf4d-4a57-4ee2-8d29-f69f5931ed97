@@ -90,7 +90,7 @@ const ContactReserveForm = ({
               href="mailto:hello@alicewebdesign.com"
               className="btn-secondary py-2 px-4 text-xs font-mono uppercase flex items-center gap-2 text-foreground/90 hover:border-primary/50"
             >
-              <Mail className="size-3.5 text-primary" /> hello@alicewebdesign.com
+              <Mail className="size-3.5 text-primary" /> alicepricelevi@.com
             </a>
             <span className="px-3 py-1 rounded-full text-xs font-mono text-muted-foreground bg-card border border-border flex items-center gap-1.5">
               <Clock className="size-3 text-primary animate-pulse" /> SLA: &lt; 2 Hours
