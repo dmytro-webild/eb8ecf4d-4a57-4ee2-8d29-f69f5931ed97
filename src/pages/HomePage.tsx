@@ -14,7 +14,7 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Alice Web Design"
           description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png?_wi=1"
           imageAlt="Modern aesthetic web design studio team collaborating on website projects"
           leftLabel="/Next-Gen Web Engineering"
           rightLabel="/Get Found Online"
@@ -180,7 +180,7 @@ export default function HomePage() {
           label="/Clear Call to Action"
           title="Schedule Your Free Strategy Audit & Web Consultation"
           description="Ready to transform your online presence and dominate local search? Request your complimentary web & SEO audit below, and our team will get back to you in under 2 hours."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png?_wi=2"
           imageAlt="Alice Web Design strategy consultation and high-tech workspace"
           submitText="Claim Free Audit & Strategy Call"
           successText="Thank you! Your free audit request has been received. An Alice Web Design strategist will email your breakdown within 2 hours."
