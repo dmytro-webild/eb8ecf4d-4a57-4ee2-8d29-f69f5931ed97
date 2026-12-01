@@ -104,36 +104,41 @@ export default function HomePage() {
               name: "Marcus Vance",
               caption: "Owner, Vance Heating & Air",
               quote: "Alice Web Design redesigned our site with a sleek high-tech look and got us into the Google Local 3-Pack within 6 weeks. Our emergency service calls doubled!",
-              imageSrc: "https://images.pexels.com/photos/8482824/pexels-photo-8482824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Marcus Vance, HVAC company owner"
+              result: "Emergency Calls Doubled in 6 Weeks",
+              industry: "HVAC & Climate Services",
+              rating: 5
             },
             {
               name: "Dr. Elena Rostova",
               caption: "Lead Dentist, Apex Dental Clinic",
               quote: "The automated online booking and clean futuristic layout completely transformed patient onboarding. We get 25+ new patient bookings per week directly from search.",
-              imageSrc: "https://picsum.photos/seed/2000538050/1200/800",
-              imageAlt: "Dr. Elena Rostova"
+              result: "25+ New Patient Bookings / Week",
+              industry: "Medical & Dental Practice",
+              rating: 5
             },
             {
               name: "Jason Thorne",
               caption: "Managing Partner, Thorne Legal",
               quote: "Our previous site looked stuck in 2010. Alice Web Design delivered a confident, high-tech site that commands authority. Local consultations are up 180%.",
-              imageSrc: "https://picsum.photos/seed/291083330/1200/800",
-              imageAlt: "Jason Thorne"
+              result: "+180% Local Consultations",
+              industry: "Legal & Professional Services",
+              rating: 5
             },
             {
               name: "Samantha Reed",
               caption: "Founder, Premier Auto Spa",
               quote: "The sub-second speed and instant SMS lead routing mean we capture customers before our competitors even return their calls. Best investment we've made.",
-              imageSrc: "https://picsum.photos/seed/982443774/1200/800",
-              imageAlt: "Samantha Reed"
+              result: "Sub-Second Lead Routing",
+              industry: "Automotive & Detailing",
+              rating: 5
             },
             {
               name: "David Chen",
               caption: "Director, Apex Roofing & Solar",
               quote: "Transparent pricing, zero technical headaches, and real revenue results. If you want your local business to dominate online search, hire Alice Web Design.",
-              imageSrc: "https://picsum.photos/seed/1659615294/1200/800",
-              imageAlt: "David Chen"
+              result: "Top Search Rank Dominance",
+              industry: "Roofing & Renewable Energy",
+              rating: 5
             }
           ]}
         />
