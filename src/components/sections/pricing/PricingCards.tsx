@@ -21,7 +21,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     id: "starter",
     name: "Starter Local",
     tagline: "Essential futuristic web presence built for high conversion & local trust.",
-    price: "$1,490",
+    price: "$350",
     period: "one-time flat investment",
     setupFee: "Includes 1 year free high-speed hosting",
     features: [
@@ -29,8 +29,8 @@ const DEFAULT_PLANS: PricingPlan[] = [
       "Google Business Profile Setup & Sync",
       "Sub-800ms Mobile Speed Infrastructure",
       "Lead Capture Form & Instant Email Alert",
-      "SSL Security Shield & Cloud CDN",
-      "Standard 5-Day Delivery Guarantee"
+      "",
+      "Standard 5-10 Day Delivery Guarantee"
     ],
     ctaText: "Select Starter Plan",
     ctaHref: "#consultation"
@@ -119,7 +119,7 @@ export default function PricingCards({
               <Zap className="size-3.5 text-primary" /> Zero Contract Lock-In
             </span>
             <span className="px-3.5 py-1 rounded-full text-xs font-mono text-foreground/80 flex items-center gap-1.5">
-              <Check className="size-3.5 text-primary" /> 5-Day Delivery Guarantee
+              <Check className="size-3.5 text-primary" /> 5-10 Day Delivery Guarantee
             </span>
           </div>
         </div>
