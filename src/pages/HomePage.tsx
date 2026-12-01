@@ -65,8 +65,7 @@ export default function HomePage() {
           ariaLabel="Performance metrics and growth statistics for Alice Web Design"
           items={[
             {
-              value: 310,
-              suffix: "%",
+              value: "90%",
               label: "Average increase in Google Maps search visibility",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098869520-nlosbv4c.jpg",
               imageAlt: "High growth analytics chart"
