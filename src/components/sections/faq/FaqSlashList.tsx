@@ -34,7 +34,7 @@ const FaqSlashList = ({
   label = "/Good to know",
   title = "Questions we hear at the counter",
   description = "Still curious? Ask us anything at the counter or drop us a line.",
-  imageSrc = "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=800",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796096204516-5ybky0k1.jpg",
   imageAlt = "",
   sticker = "ask away",
   items = DEFAULT_ITEMS,
