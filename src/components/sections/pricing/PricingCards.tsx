@@ -37,7 +37,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
   {
     id: "growth",
     name: "Growth Engine & Shopify Management. ",
-    tagline: "High-converting web design & complete Google Local 3-Pack rank dominance.",
+    tagline: "Your all-in one Shopify solution for building, managing and optimizing online stores. Create a seamless shopping experince designed to attract customers, increase conversions, and support long- term growth. ",
     price: "$1,000",
     period: "one-time flat investment",
     setupFee: "Most popular choice for local growth",
