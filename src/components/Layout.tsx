@@ -51,7 +51,7 @@ export default function Layout() {
           emailLabel="Business Email*"
           emailPlaceholder="owner@yourcompany.com"
           submitText="Get Growth Insights"
-          imageSrc="https://images.pexels.com/photos/33714894/pexels-photo-33714894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796101156133-uns83zr6.jpg"
           imageAlt="Alice Web Design digital engineering studio setup"
           caption="/High-Impact Web Engineering for High-Growth Local Businesses"
           columns={[
