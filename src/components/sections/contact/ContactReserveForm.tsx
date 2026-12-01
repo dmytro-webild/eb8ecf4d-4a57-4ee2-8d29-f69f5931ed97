@@ -41,7 +41,7 @@ const ContactReserveForm = ({
     "Strategy Audit: 100% Free & Zero Obligation",
     "Location: Serving High-Growth Local Businesses Nationwide"
   ],
-  imageSrc = "https://images.pexels.com/photos/39190485/pexels-photo-39190485.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796100611068-92wg67lq.png",
   imageAlt = "Alice Web Design strategy consultation and high-tech workspace",
   stickerText = "Alice Web Design · Fast Strategy Audit",
   ariaLabel,
