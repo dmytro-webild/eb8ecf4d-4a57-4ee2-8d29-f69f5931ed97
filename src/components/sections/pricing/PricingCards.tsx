@@ -36,7 +36,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
   },
   {
     id: "growth",
-    name: "Growth Engine",
+    name: "Growth Engine & Shopify Management. ",
     tagline: "High-converting web design & complete Google Local 3-Pack rank dominance.",
     price: "$1,000",
     period: "one-time flat investment",
@@ -58,7 +58,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     id: "dominator",
     name: "Video & Content Engine",
     tagline: "Comprehensive web & SEO ecosystem for multi-location & top market leaders.",
-    price: "$2,500",
+    price: "$500",
     period: "one-time flat investment",
     setupFee: "Complete digital market takeover",
     features: [
