@@ -1,8 +1,20 @@
+import ServicesGrid from "@/components/sections/services/ServicesGrid";
+import IndustriesServed from "@/components/sections/industries/IndustriesServed";
 import ContactReserveForm from "@/components/sections/contact/ContactReserveForm";
 
 export default function HomePage() {
   return (
     <>
+      {/* Core Solutions Section */}
+      <div id="solutions" data-webild-section="ServicesGrid" data-webild-section-id="ServicesGrid-1" data-section="solutions">
+        <ServicesGrid />
+      </div>
+
+      {/* Industries Served Section */}
+      <div id="industries" data-webild-section="IndustriesServed" data-webild-section-id="IndustriesServed-1" data-section="industries">
+        <IndustriesServed />
+      </div>
+
       {/* Consultation Section */}
       <div id="consultation" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="consultation">
         <ContactReserveForm
