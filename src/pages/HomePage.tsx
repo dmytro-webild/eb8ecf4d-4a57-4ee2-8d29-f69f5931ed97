@@ -86,7 +86,7 @@ export default function HomePage() {
             {
               value: "99.8%",
               label: "Client retention rate across local service sectors",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796098947206-woz6w087.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796102821228-rj0ox1qe.jpg",
               imageAlt: "Long term client partnership"
             }
           ]}
