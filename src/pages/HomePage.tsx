@@ -182,10 +182,10 @@ export default function HomePage() {
           imageAlt="Alice Web Design strategy consultation and high-tech workspace"
           stickerText="Alice Web Design · Growth Audit"
           labels={{
-            name: "Your Full Name*",
-            email: "Business Email*",
-            phone: "Phone Number*",
-            note: "Your Website URL, City & Business Goals*"
+            name: "Full Name",
+            email: "Business Email",
+            phone: "Phone Number",
+            note: "Website URL & Primary Business Goals"
           }}
         />
       </div>
