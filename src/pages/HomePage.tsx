@@ -14,7 +14,7 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Alice Web Design"
           description="Sleek, futuristic web design and local SEO engineered to help local businesses get found on Google."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png?_wi=1"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png"
           imageAlt="Modern aesthetic web design studio team collaborating on website projects"
           leftLabel="/Next-Gen Web Engineering"
           rightLabel="/Get Found Online"
@@ -150,8 +150,6 @@ export default function HomePage() {
           label="/Frequently Asked Questions"
           title="Everything you need to know about scaling online"
           description="Have questions about our futuristic web design, local SEO tactics, pricing, or delivery timeline? Here are answers to common questions."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796096204516-5ybky0k1.jpg"
-          imageAlt="Alice Web Design engineering team building high-converting local business websites"
           sticker="Guaranteed ROI"
           items={[
             {
@@ -180,8 +178,6 @@ export default function HomePage() {
           label="/Clear Call to Action"
           title="Schedule Your Free Strategy Audit & Web Consultation"
           description="Ready to transform your online presence and dominate local search? Request your complimentary web & SEO audit below, and our team will get back to you in under 2 hours."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1795899461343-jhkb0x7q.png?_wi=2"
-          imageAlt="Alice Web Design strategy consultation and high-tech workspace"
           submitText="Claim Free Audit & Strategy Call"
           successText="Thank you! Your free audit request has been received. An Alice Web Design strategist will email your breakdown within 2 hours."
           details={[
@@ -190,6 +186,7 @@ export default function HomePage() {
             "Strategy Audit: 100% Free & Zero Obligation",
             "Location: Serving High-Growth Local Businesses Nationwide"
           ]}
+          imageAlt="Alice Web Design strategy consultation and high-tech workspace"
           stickerText="Alice Web Design · Growth Audit"
           labels={{
             name: "Your Full Name*",

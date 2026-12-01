@@ -13,7 +13,6 @@ type ImageScrollParallaxProps = {
   imageAlt?: string;
   strength?: number;
   className?: string;
-  imgClassName?: string;
 };
 
 const ImageScrollParallax = ({
@@ -21,7 +20,6 @@ const ImageScrollParallax = ({
   imageAlt = "",
   strength = 0.15,
   className = "",
-  imgClassName = "",
 }: ImageScrollParallaxProps) => {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
@@ -39,7 +37,7 @@ const ImageScrollParallax = ({
         loading="lazy"
         decoding="async"
         style={{ y: reduce ? 0 : y, top: `${-travel * 100}%`, height: `${(1 + 2 * travel) * 100}%` }}
-        className={cn("absolute inset-x-0 w-full object-cover will-change-transform", imgClassName)}
+        className="absolute inset-x-0 w-full object-cover will-change-transform"
       />
     </div>
   );

@@ -80,13 +80,7 @@ const FaqSlashList = ({
           )}
           {imageSrc && (
             <div className="relative mt-[clamp(1rem,2.4vw,2rem)] w-[min(calc(100%-2.5rem),17rem)]">
-              <ImageScrollParallax
-                imageSrc={imageSrc}
-                imageAlt={imageAlt}
-                strength={0.2}
-                className="aspect-square rounded-[var(--radius-image)] border border-border shadow-lg overflow-hidden bg-card"
-                imgClassName={imageSrc.includes("uploaded-1796096204516") ? "object-cover object-top scale-110" : "object-cover object-[70%_25%]"}
-              />
+              <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.2} className="aspect-square rounded-[var(--radius-image)]" />
               {sticker && <ToastedSticker text={sticker} glyph="smile" delay={0.2} className="absolute -right-10 top-6 size-20 lg:-right-12 lg:size-24" />}
             </div>
           )}

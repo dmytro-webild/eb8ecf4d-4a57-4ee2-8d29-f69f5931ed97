@@ -108,7 +108,7 @@ const HeroWordmarkWindow = ({
           <motion.div
             ref={headRef}
             style={live ? { opacity: headOpacity, y: headY } : undefined}
-            className="relative z-20 flex flex-col items-center pb-[clamp(1.5rem,4svh,3rem)] pt-[clamp(5.5rem,13svh,8.5rem)] text-center"
+            className="relative z-[1] flex flex-col items-center pb-[clamp(1.5rem,4svh,3rem)] pt-[clamp(5.5rem,13svh,8.5rem)] text-center"
           >
             <h1
               data-hero-title
@@ -168,9 +168,8 @@ const HeroWordmarkWindow = ({
                 decoding="async"
                 animate={live ? { transform: ["scale(1)", "scale(1.06)", "scale(1)"] } : undefined}
                 transition={{ duration: 28, ease: "linear", repeat: Infinity }}
-                className="size-full object-cover object-[70%_25%]"
+                className="size-full object-cover"
               />
-              <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-linear-to-b from-background/80 via-background/20 to-background/90" />
             </motion.div>
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] bg-linear-to-t from-black/45 to-transparent" />
             <div className="absolute bottom-0 left-1/2 flex w-[var(--container)] -translate-x-1/2 items-end justify-between gap-[1rem] pb-[clamp(1.5rem,4svh,2.75rem)] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] text-white">
