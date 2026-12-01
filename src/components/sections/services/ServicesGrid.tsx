@@ -25,9 +25,9 @@ const DEFAULT_SERVICES: (ServiceItem & { iconComponent: React.ElementType })[] =
   {
     id: "local-seo",
     code: "02 // SEARCH MATRIX",
-    title: "Google Maps & Local SEO Domination",
-    description: "Capture top placement on Google Local 3-Pack and rank for high-intent search terms across your service territory.",
-    features: ["Google Business Profile optimization", "High-intent local keyword domination", "Geo-targeted service area pages", "Local citation & map pack sync"],
+    title: "Automated 5- Star Review Booster. ",
+    description: "Automatically convert satisfied clients into 5- star Google Reviews. Supercharge your local reputation and trigger Google algorithm rank boosts. ",
+    features: ["Automated SMS review requests ", "Customer satisfaction filtering  ", "", ""],
     badge: "HIGH ROI",
     iconComponent: Search
   },
