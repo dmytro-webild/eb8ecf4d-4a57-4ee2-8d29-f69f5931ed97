@@ -1,11 +1,9 @@
-import { useRef } from "react";
-import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { Phone, Mail, Clock, ShieldCheck, ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
-import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
+import { Phone, Mail, Clock, ShieldCheck, ArrowRight, CheckCircle2, Loader2, Sparkles } from "lucide-react";
+import Media from "@/components/kit/Media";
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
-import ToastedSticker from "@/components/kit/ToastedSticker";
 import { useSiteForm } from "@/components/kit/submitForm";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -39,127 +37,78 @@ const ContactReserveForm = ({
   details,
   imageSrc = "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796100611068-92wg67lq.png",
   imageAlt = "Alice Web Design strategy consultation and high-tech workspace",
-  stickerText = "Alice Web Design · Growth Audit",
+  stickerText = "Alice Web Design · Fast 2-Hour Response",
   ariaLabel,
   className,
 }: ContactReserveFormProps) => {
   const reduce = useReducedMotion();
-  const photoRef = useRef<HTMLDivElement>(null);
   const form = useSiteForm();
-  const { scrollYProgress } = useScroll({ target: photoRef, offset: ["start end", "center center"] });
-  const clipPath = useTransform(scrollYProgress, [0, 1], ["inset(12% 10% 12% 10%)", "inset(0% 0% 0% 0%)"]);
-
-  const fields = [
-    { name: "name", label: `${labels?.name ?? "Your Full Name"}*`, type: "text", placeholder: "e.g. Marcus Vance", required: true, wide: false },
-    { name: "email", label: `${labels?.email ?? "Business Email"}*`, type: "email", placeholder: "owner@yourcompany.com", required: true, wide: false },
-    { name: "phone", label: `${labels?.phone ?? "Phone Number"}*`, type: "tel", placeholder: "(202) 993-1781", required: true, wide: false },
-    { name: "service", label: "Package / Service Goal", type: "text", placeholder: "e.g. Growth Engine / Local SEO", required: false, wide: false },
-  ];
 
   return (
     <section aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
-      <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
-        <div className="flex flex-col">
+      <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+        {/* Left Column: Headline & Direct Contact Info */}
+        <div className="flex flex-col lg:col-span-5">
           {label && (
-            <p className="mb-4 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
+            <p className="mb-3 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
               {label}
             </p>
           )}
-          <SnellenbergWordRise tag="h2" text={title} className="text-balance text-[length:var(--text-h1)] font-bold tracking-tight text-foreground" />
+
+          <SnellenbergWordRise
+            tag="h2"
+            text={title}
+            className="text-balance text-[length:var(--text-h1)] font-bold tracking-tight text-foreground leading-[1.1]"
+          />
+
           {description && (
-            <motion.p
-              initial={reduce ? false : { opacity: 0, y: 12 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: 0.9, ease, delay: 0.15 }}
-              className="mt-4 max-w-[32em] text-balance text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed"
-            >
+            <p className="mt-4 text-balance text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
               {description}
-            </motion.p>
+            </p>
           )}
 
-          {/* Quick Direct Contact Badges */}
-          <div className="mt-6 flex flex-wrap items-center gap-3">
+          {/* Clean Contact Info Pills */}
+          <div className="mt-6 flex flex-wrap gap-3">
             <a
               href="tel:2029931781"
-              className="btn-secondary py-2 px-4 text-xs font-mono uppercase flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10 transition-colors"
+              className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 text-xs font-mono text-foreground hover:border-primary/50 transition-colors"
             >
-              <Phone className="size-3.5" /> Call (202) 993-1781
+              <Phone className="size-3.5 text-primary shrink-0" />
+              <span>(202) 993-1781</span>
             </a>
             <a
               href="mailto:hello@alicewebdesign.com"
-              className="btn-secondary py-2 px-4 text-xs font-mono uppercase flex items-center gap-2 text-foreground/90 hover:border-primary/50"
+              className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 text-xs font-mono text-foreground hover:border-primary/50 transition-colors"
             >
-              <Mail className="size-3.5 text-primary" /> alicepricelevi@.com
+              <Mail className="size-3.5 text-primary shrink-0" />
+              <span>hello@alicewebdesign.com</span>
             </a>
-            <span className="px-3 py-1 rounded-full text-xs font-mono text-muted-foreground bg-card border border-border flex items-center gap-1.5">
-              <Clock className="size-3 text-primary animate-pulse" /> SLA: &lt; 2 Hours
-            </span>
+            <div className="inline-flex items-center gap-2 rounded-lg border border-primary/20 bg-primary/5 px-3.5 py-2 text-xs font-mono text-primary">
+              <Clock className="size-3.5 shrink-0" />
+              <span>Audit turn-around: &lt; 2 Hrs</span>
+            </div>
           </div>
 
-          {/* Form */}
-          <motion.form
-            onSubmit={form.onSubmit}
-            initial={reduce ? false : { opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-            transition={{ duration: 0.9, ease, delay: 0.25 }}
-            className="mt-8 grid grid-cols-2 gap-x-[var(--gap)] gap-y-5 p-6 rounded-[var(--radius-card)] bg-card border border-border/80 shadow-[0_0_30px_rgba(0,0,0,0.3)]"
-          >
-            {form.honeypot}
-            {fields.map((field) => (
-              <label key={field.name} className={cn("flex min-w-0 flex-col gap-2", field.wide ? "col-span-2" : "col-span-2 sm:col-span-1")}>
-                <p className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">{field.label}</p>
-                <input
-                  name={field.name}
-                  type={field.type}
-                  required={field.required}
-                  placeholder={field.placeholder}
-                  className="w-full min-w-0 rounded-lg border border-border bg-background/80 px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/60 focus:border-primary focus:ring-1 focus:ring-primary/50 font-sans"
-                />
-              </label>
-            ))}
-            <label className="col-span-2 flex flex-col gap-2">
-              <p className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
-                {labels?.note ?? "Your Website URL, City & Business Goals*"}
-              </p>
-              <textarea
-                name="note"
-                rows={3}
-                required
-                placeholder="e.g. www.mycompany.com in Chicago, IL — looking to improve local Google search visibility and convert more leads."
-                className="w-full resize-none rounded-lg border border-border bg-background/80 px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/60 focus:border-primary focus:ring-1 focus:ring-primary/50 font-sans"
+          {/* Clean Image Preview Card */}
+          {imageSrc && (
+            <div className="relative mt-8 overflow-hidden rounded-[var(--radius-image)] border border-border bg-card shadow-lg hidden sm:block">
+              <Media
+                src={imageSrc}
+                alt={imageAlt}
+                className="aspect-[16/9] w-full object-cover"
               />
-            </label>
-            <div className="col-span-2 flex flex-col gap-3 pt-2">
-              <button
-                type="submit"
-                disabled={form.sending}
-                className="btn-primary w-full py-4 text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(0,240,255,0.4)] transition-all cursor-pointer disabled:opacity-75"
-              >
-                {form.sending ? (
-                  <>
-                    <Loader2 className="size-4 animate-spin text-primary-foreground" />
-                    <span className="btn-label">Sending Request...</span>
-                  </>
-                ) : (
-                  <>
-                    <span className="btn-label">{submitText}</span>
-                    <ArrowRight className="size-4" />
-                  </>
-                )}
-              </button>
-              {form.sent && (
-                <div role="status" className="p-4 rounded-lg bg-primary/10 border border-primary/30 text-primary text-xs font-mono flex items-center gap-2.5 animate-in fade-in slide-in-from-top-1">
-                  <CheckCircle2 className="size-4 shrink-0" />
-                  <span>{successText}</span>
+              <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+              {stickerText && (
+                <div className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full border border-border/80 bg-background/90 px-3 py-1 text-xs font-mono text-foreground backdrop-blur-md">
+                  <Sparkles className="size-3 text-primary animate-pulse" />
+                  <span>{stickerText}</span>
                 </div>
               )}
             </div>
-          </motion.form>
+          )}
 
           {details && details.length > 0 && (
-            <div className="mt-8 flex flex-col gap-1.5 border-t border-border pt-5">
+            <div className="mt-6 flex flex-col gap-2 border-t border-border pt-4">
               {details.map((line, index) => (
                 <p key={index} className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-muted-foreground flex items-center gap-2">
                   <ShieldCheck className="size-3.5 text-primary shrink-0" /> {line}
@@ -169,12 +118,99 @@ const ContactReserveForm = ({
           )}
         </div>
 
-        {/* Right side Image & Sticker */}
-        <div ref={photoRef} className="relative min-h-[26rem] lg:min-h-[36rem]">
-          <motion.div style={{ clipPath: reduce ? undefined : clipPath }} className="absolute inset-0">
-            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.18} className="aspect-auto size-full rounded-[var(--radius-image)] border border-border" />
-          </motion.div>
-          <ToastedSticker text={stickerText} glyph="sparkles" className="absolute -left-4 -top-6 size-24 lg:-left-10 lg:size-32" />
+        {/* Right Column: Clean, Streamlined Form */}
+        <div className="lg:col-span-7">
+          <motion.form
+            onSubmit={form.onSubmit}
+            initial={reduce ? false : { opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            transition={{ duration: 0.6, ease }}
+            className="rounded-[var(--radius-card)] bg-card p-6 sm:p-8 border border-border shadow-xl flex flex-col gap-5"
+          >
+            {form.honeypot}
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label className="flex flex-col gap-1.5 min-w-0">
+                <span className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
+                  {labels?.name ?? "Full Name"}*
+                </span>
+                <input
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="e.g. Marcus Vance"
+                  className="w-full rounded-lg border border-border bg-background px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/50 focus:border-primary focus:ring-1 focus:ring-primary font-sans"
+                />
+              </label>
+
+              <label className="flex flex-col gap-1.5 min-w-0">
+                <span className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
+                  {labels?.email ?? "Business Email"}*
+                </span>
+                <input
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="owner@yourcompany.com"
+                  className="w-full rounded-lg border border-border bg-background px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/50 focus:border-primary focus:ring-1 focus:ring-primary font-sans"
+                />
+              </label>
+            </div>
+
+            <label className="flex flex-col gap-1.5 w-full">
+              <span className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
+                {labels?.phone ?? "Phone Number"}*
+              </span>
+              <input
+                name="phone"
+                type="tel"
+                required
+                placeholder="(202) 993-1781"
+                className="w-full rounded-lg border border-border bg-background px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/50 focus:border-primary focus:ring-1 focus:ring-primary font-sans"
+              />
+            </label>
+
+            <label className="flex flex-col gap-1.5 w-full">
+              <span className="font-mono text-xs uppercase tracking-[var(--label-tracking)] text-foreground/90 font-semibold">
+                {labels?.note ?? "Website URL & Primary Business Goal"}*
+              </span>
+              <textarea
+                name="note"
+                rows={3}
+                required
+                placeholder="e.g. www.vanceheating.com — looking to rank top 3 on Google Maps in Chicago."
+                className="w-full resize-none rounded-lg border border-border bg-background px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none transition-all placeholder:text-muted-foreground/50 focus:border-primary focus:ring-1 focus:ring-primary font-sans"
+              />
+            </label>
+
+            <div className="flex flex-col gap-3 pt-2">
+              <button
+                type="submit"
+                disabled={form.sending}
+                className="btn-primary w-full py-3.5 text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer disabled:opacity-75 transition-transform active:scale-[0.99]"
+              >
+                {form.sending ? (
+                  <>
+                    <Loader2 className="size-4 animate-spin text-primary-foreground" />
+                    <span>Sending Audit Request...</span>
+                  </>
+                ) : (
+                  <>
+                    <span>{submitText}</span>
+                    <ArrowRight className="size-4" />
+                  </>
+                )}
+              </button>
+
+              {form.sent && (
+                <div role="status" className="p-4 rounded-lg bg-primary/10 border border-primary/30 text-primary text-xs font-mono flex items-center gap-2.5 animate-in fade-in slide-in-from-top-1">
+                  <CheckCircle2 className="size-4 shrink-0 text-primary" />
+                  <span>{successText}</span>
+                </div>
+              )}
+            </div>
+          </motion.form>
         </div>
       </div>
     </section>
