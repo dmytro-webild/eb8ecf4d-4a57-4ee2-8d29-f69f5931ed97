@@ -42,7 +42,6 @@ export default function Layout() {
             text: "Free Strategy Audit",
             href: "#consultation"
           }}
-          introDelay={3}
         />
       </header>
       <main className="flex-grow" data-button="pill" data-card="default" data-pattern="stripes">
