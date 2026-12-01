@@ -1,5 +1,4 @@
 import HeroWordmarkWindow from "@/components/sections/hero/HeroWordmarkWindow";
-import AboutScatteredPolaroids from "@/components/sections/about/AboutScatteredPolaroids";
 import ServicesGrid from "@/components/sections/services/ServicesGrid";
 import PricingCards from "@/components/sections/pricing/PricingCards";
 import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand";
@@ -43,44 +42,6 @@ export default function HomePage() {
           label="/Core Capabilities"
           title="Engineering Local Market Domination"
           description="Everything local service businesses need to outshine competitors, capture high-intent leads, and turn local Google search traffic into predictable revenue."
-        />
-      </div>
-
-      {/* Why Us / Process Section */}
-      <div id="about" data-webild-section="AboutScatteredPolaroids" data-webild-section-id="AboutScatteredPolaroids-1" data-section="about">
-        <AboutScatteredPolaroids
-          label="/Our High-Tech Process"
-          title="How we transform local business visibility into 3x lead volume"
-          items={[
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mi6FHcxmHglDbelvVWflZAJ9lW/uploaded-1796095026793-wvox5izq.png",
-              imageAlt: "Digital SEO audit and keyword strategy mapping",
-              caption: "1. Local Search Matrix & Competitor Audit",
-              sticker: "Search Matrix"
-            },
-            {
-              imageSrc: "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Futuristic website UI design and conversion architecture",
-              caption: "2. High-Tech Web UI & Conversion Architecture",
-              sticker: "Futuristic Design"
-            },
-            {
-              imageSrc: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Sub-second speed optimization and cloud engineering",
-              caption: "3. Sub-800ms Speed Engine & Mobile Optimization"
-            },
-            {
-              imageSrc: "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Automated booking integration and SMS lead routing",
-              caption: "4. Automated 24/7 Lead & Booking Engines",
-              sticker: "Automated Leads"
-            },
-            {
-              imageSrc: "https://images.pexels.com/photos/9182457/pexels-photo-9182457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=1",
-              imageAlt: "Google Maps rank domination and client growth dashboard",
-              caption: "5. Google Maps 3-Pack Rank Domination"
-            }
-          ]}
         />
       </div>
 

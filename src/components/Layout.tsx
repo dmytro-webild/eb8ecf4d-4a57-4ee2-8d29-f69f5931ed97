@@ -14,10 +14,6 @@ export default function Layout() {
               href: "#services"
             },
             {
-              name: "Process",
-              href: "#about"
-            },
-            {
               name: "Pricing",
               href: "#pricing"
             },
@@ -120,10 +116,6 @@ export default function Layout() {
                 {
                   label: "Services",
                   href: "#services"
-                },
-                {
-                  label: "Our Process",
-                  href: "#about"
                 },
                 {
                   label: "Pricing Plans",
