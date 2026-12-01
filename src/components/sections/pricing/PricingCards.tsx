@@ -64,7 +64,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     period: "one-time flat investment",
     setupFee: "Complete digital market takeover",
     features: [
-      "Unlimited Geo-Targeted Service Pages",
+      "Video Editing & Production. ",
       "Multi-City Google Maps 3-Pack Dominance",
       "AI Lead Qualification & Automated SMS Bot",
       "Automated Competitor Rank Tracking Matrix",
