@@ -66,7 +66,7 @@ const DEFAULT_PLANS: PricingPlan[] = [
     features: [
       "Video Editing & Production. ",
       "Instagram Reels, TikTok & Youtube Shorts. ",
-      "AI Lead Qualification & Automated SMS Bot",
+      "Color Grading & Audio Enhancement. ",
       "Automated Competitor Rank Tracking Matrix",
       "Monthly Conversion Rate Optimization",
       "VIP Concierge 1-Hour Change Requests"
